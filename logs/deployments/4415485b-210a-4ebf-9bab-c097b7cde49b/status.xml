@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<deployment>
+  <id>4415485b-210a-4ebf-9bab-c097b7cde49b</id>
+  <author>N/A</author>
+  <deployer>OneDeploy</deployer>
+  <authorEmail>N/A</authorEmail>
+  <message>OneDeploy</message>
+  <progress></progress>
+  <status>Success</status>
+  <statusText></statusText>
+  <lastSuccessEndTime>2026-07-03T13:11:35.2450663Z</lastSuccessEndTime>
+  <receivedTime>2026-07-03T13:11:07.6033231Z</receivedTime>
+  <startTime>2026-07-03T13:11:08.9910553Z</startTime>
+  <endTime>2026-07-03T13:11:35.2450663Z</endTime>
+  <complete>True</complete>
+  <is_temp>False</is_temp>
+  <is_readonly>True</is_readonly>
+  <containerId>85520e4cfcdb</containerId>
+  <buildSummary />
+</deployment>

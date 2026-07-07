@@ -1,0 +1,392 @@
+2026-07-07T07:03:09.8809073+00:00 ContainerStatus: State: Starting, Action: EstablishingSiteNetworks, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: , DetailsLevel: INFO
+2026-07-07T07:03:10.2577257+00:00 ContainerStatus: State: Starting, Action: StartingSiteContainers, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: , DetailsLevel: INFO
+2026-07-07T07:03:10.2579861+00:00 ContainerStatus: Container start method called.
+2026-07-07T07:03:10.2641731+00:00 ContainerStatus: State: Starting, Action: PullingImage, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Pulling image 10.1.0.5:13209/appsvc/node:24-lts_20260504.4.tuxprod for employee-portal-pranjal., DetailsLevel: INFO
+2026-07-07T07:03:10.2648815+00:00 ContainerStatus: Establishing network.
+2026-07-07T07:03:10.2653562+00:00 ContainerStatus: Pulling image: appsvc/node:24-lts_20260504.4.tuxprod.
+2026-07-07T07:04:06.9951034+00:00 ContainerStatus: Image appsvc/node:24-lts_20260504.4.tuxprod is pulled from registry 10.1.0.5:13209
+2026-07-07T07:04:06.9984108+00:00 ContainerStatus: Container is starting.
+2026-07-07T07:04:06.9985687+00:00 ContainerStatus: State: Starting, Action: MountingVolumes, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Mounting volumes for employee-portal-pranjal., DetailsLevel: INFO
+2026-07-07T07:04:06.9987167+00:00 ContainerStatus: Establishing user namespace if not established already.
+2026-07-07T07:04:06.9989292+00:00 ContainerStatus: Establishing network if not established already.
+2026-07-07T07:04:06.9990587+00:00 ContainerStatus: Mounting volumes.
+2026-07-07T07:04:07.0104114+00:00 ContainerStatus: Nested mountpoint 
+2026-07-07T07:04:07.0204523+00:00 ContainerStatus: Nested mountpoint volatile/logs
+2026-07-07T07:04:07.0234703+00:00 ContainerStatus: Nested mountpoint 
+2026-07-07T07:04:07.0441613+00:00 ContainerStatus: Nested mountpoint 
+2026-07-07T07:04:07.0466124+00:00 ContainerStatus: Nested mountpoint 
+2026-07-07T07:04:07.0571431+00:00 ContainerStatus: Nested mountpoint 
+2026-07-07T07:04:08.3599986+00:00 ContainerStatus: State: Starting, Action: CreatingContainer, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Finished pulling container image and mounting volumes for employee-portal-pranjal. Allocatinng the rest of the container resources to finish container creation., DetailsLevel: INFO
+2026-07-07T07:04:08.3601370+00:00 ContainerStatus: Creating container.
+2026-07-07T07:04:08.3604863+00:00 ContainerStatus: Creating pipes for streaming container io.
+2026-07-07T07:04:08.3609005+00:00 ContainerStatus: Creating stdout named pipe at /podr/container/pipe/0b10c09ac6aa_employee-portal-pranjal/stdout_367b76fc1a394640a80fac82fe338beb.
+2026-07-07T07:04:08.3624280+00:00 ContainerStatus: Successfully created stdout named pipe at: /podr/container/pipe/0b10c09ac6aa_employee-portal-pranjal/stdout_367b76fc1a394640a80fac82fe338beb.
+2026-07-07T07:04:08.3625611+00:00 ContainerStatus: Opening named pipe /podr/container/pipe/0b10c09ac6aa_employee-portal-pranjal/stdout_367b76fc1a394640a80fac82fe338beb for reading in non-blocking mode.
+2026-07-07T07:04:08.3628162+00:00 ContainerStatus: Successfully opened named pipe: /podr/container/pipe/0b10c09ac6aa_employee-portal-pranjal/stdout_367b76fc1a394640a80fac82fe338beb.
+2026-07-07T07:04:08.3630220+00:00 ContainerStatus: Successfully removed non-blocking flag from /podr/container/pipe/0b10c09ac6aa_employee-portal-pranjal/stdout_367b76fc1a394640a80fac82fe338beb.
+2026-07-07T07:04:08.3637648+00:00 ContainerStatus: Creating stderr named pipe at /podr/container/pipe/0b10c09ac6aa_employee-portal-pranjal/stderr_fd7a8ef1918141878f4916f161121d13.
+2026-07-07T07:04:08.3639685+00:00 ContainerStatus: Successfully created stderr named pipe at: /podr/container/pipe/0b10c09ac6aa_employee-portal-pranjal/stderr_fd7a8ef1918141878f4916f161121d13.
+2026-07-07T07:04:08.3642169+00:00 ContainerStatus: Opening named pipe /podr/container/pipe/0b10c09ac6aa_employee-portal-pranjal/stderr_fd7a8ef1918141878f4916f161121d13 for reading in non-blocking mode.
+2026-07-07T07:04:08.3643655+00:00 ContainerStatus: Successfully opened named pipe: /podr/container/pipe/0b10c09ac6aa_employee-portal-pranjal/stderr_fd7a8ef1918141878f4916f161121d13.
+2026-07-07T07:04:08.3644543+00:00 ContainerStatus: Successfully removed non-blocking flag from /podr/container/pipe/0b10c09ac6aa_employee-portal-pranjal/stderr_fd7a8ef1918141878f4916f161121d13.
+2026-07-07T07:04:08.3724621+00:00 ContainerStatus: Creating container with image: appsvc/node:24-lts_20260504.4.tuxprod from registry: 10.1.0.5:13209 and fully qualified image name: 10.1.0.5:13209/appsvc/node:24-lts_20260504.4.tuxprod
+2026-07-07T07:04:10.2367898+00:00 ContainerStatus: Starting container: 0b10c09ac6aa_employee-portal-pranjal.
+2026-07-07T07:04:10.2658667+00:00 ContainerStatus: Starting watchers and probes.
+2026-07-07T07:04:10.2661504+00:00 ContainerStatus: Starting metrics collection.
+2026-07-07T07:04:10.2663442+00:00 ContainerStatus: Container is running.
+2026-07-07T07:04:10.2664399+00:00 ContainerStatus: State: Starting, Action: CreatingContainer, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Container employee-portal-pranjal successfully created and is running., DetailsLevel: INFO
+2026-07-07T07:04:10.3175305+00:00 ContainerStatus: Container start method finished after 60059 ms.
+2026-07-07T07:04:10.3190632+00:00 ContainerStatus: State: Starting, Action: InitiatingSiteWarmUpProbe, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Container employee-portal-pranjal successfully created and is running., DetailsLevel: INFO
+2026-07-07T07:04:10.3242203+00:00 ContainerStatus: State: Starting, Action: WaitingForSiteWarmUpProbeSuccess, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Pinging warmup path to ensure container is ready to receive requests., DetailsLevel: INFO
+2026-07-07T07:04:10.5027603+00:00 ContainerStream:    _____                               
+2026-07-07T07:04:10.5090847+00:00 ContainerStream:   /  _  \ __________ _________   ____  
+2026-07-07T07:04:10.5092231+00:00 ContainerStream:  /  /_\  \\___   /  |  \_  __ \_/ __ \ 
+2026-07-07T07:04:10.5092347+00:00 ContainerStream: /    |    \/    /|  |  /|  | \/\  ___/ 
+2026-07-07T07:04:10.5092392+00:00 ContainerStream: \____|__  /_____ \____/ |__|    \___  >
+2026-07-07T07:04:10.5092439+00:00 ContainerStream:         \/      \/                  \/ 
+2026-07-07T07:04:10.5092506+00:00 ContainerStream: A P P   S E R V I C E   O N   L I N U X
+2026-07-07T07:04:10.5092545+00:00 ContainerStream: 
+2026-07-07T07:04:10.5092589+00:00 ContainerStream: Documentation    : http://aka.ms/webapp-linux
+2026-07-07T07:04:10.5092644+00:00 ContainerStream: NodeJS quickstart: https://aka.ms/node-qs
+2026-07-07T07:04:10.5092702+00:00 ContainerStream: NodeJS Version   : v24.15.0
+2026-07-07T07:04:10.5092747+00:00 ContainerStream: Instance Name    : 10-30-0-145
+2026-07-07T07:04:10.5092819+00:00 ContainerStream: Instance Id      : 9bcf6cec3fed46c7090fdc3fa5c67430c7b41c781e86a0ecbf9de328b07e736c
+2026-07-07T07:04:10.5092856+00:00 ContainerStream: 
+2026-07-07T07:04:10.5092894+00:00 ContainerStream: Note: Any data outside '/home' is not persisted
+2026-07-07T07:04:11.4052701+00:00 ContainerStream:  * Starting OpenBSD Secure Shell server sshd
+2026-07-07T07:04:11.4300396+00:00 ContainerStream:    ...done.
+2026-07-07T07:04:11.4441967+00:00 ContainerStream: WEBSITES_INCLUDE_CLOUD_CERTS is not set to true.
+2026-07-07T07:04:11.4763446+00:00 ContainerStream: Updating certificates in /etc/ssl/certs...
+2026-07-07T07:04:18.1162149+00:00 ContainerStream: rehash: warning: skipping duplicate certificate in SSLcom-TLS-Root-2022-ECC.pem
+2026-07-07T07:04:18.1179887+00:00 ContainerStream: rehash: warning: skipping duplicate certificate in SSLcom-TLS-Root-2022-RSA.pem
+2026-07-07T07:04:18.2192622+00:00 ContainerStream: rehash: warning: skipping ca-certificates.crt,it does not contain exactly one certificate or CRL
+2026-07-07T07:04:18.2348088+00:00 ContainerStream: 4 added, 0 removed; done.
+2026-07-07T07:04:18.2349341+00:00 ContainerStream: Running hooks in /etc/ca-certificates/update.d...
+2026-07-07T07:04:18.2382611+00:00 ContainerStream: done.
+2026-07-07T07:04:18.2493308+00:00 ContainerStream: CA certificates copied and updated successfully.
+2026-07-07T07:04:18.3780063+00:00 ContainerStream:  * Starting periodic command scheduler cron
+2026-07-07T07:04:18.3881209+00:00 ContainerStream:    ...done.
+2026-07-07T07:04:18.5196599+00:00 ContainerStream: Could not find build manifest file at '/home/site/wwwroot/oryx-manifest.toml'
+2026-07-07T07:04:18.5206521+00:00 ContainerStream: Could not find operation ID in manifest. Generating an operation id...
+2026-07-07T07:04:18.5207554+00:00 ContainerStream: Build Operation ID: 6de85814-4bcc-4bf7-8467-025807167c6a
+2026-07-07T07:04:19.2543090+00:00 ContainerStream: Environment Variables for Application Insight's IPA Codeless Configuration exists..
+2026-07-07T07:04:19.4005451+00:00 ContainerStream: Writing output script to '/opt/startup/startup.sh'
+2026-07-07T07:04:19.5798646+00:00 ContainerStream: Running #!/bin/sh
+2026-07-07T07:04:19.5799400+00:00 ContainerStream: 
+2026-07-07T07:04:19.5799452+00:00 ContainerStream: # Enter the source directory to make sure the script runs where the user expects
+2026-07-07T07:04:19.5799510+00:00 ContainerStream: cd "/home/site/wwwroot"
+2026-07-07T07:04:19.5799542+00:00 ContainerStream: 
+2026-07-07T07:04:19.5799855+00:00 ContainerStream: export NODE_PATH=/usr/local/lib/node_modules:$NODE_PATH
+2026-07-07T07:04:19.5799891+00:00 ContainerStream: if [ -z "$PORT" ]; then
+2026-07-07T07:04:19.5799922+00:00 ContainerStream: 		export PORT=8080
+2026-07-07T07:04:19.5799968+00:00 ContainerStream: fi
+2026-07-07T07:04:19.5799998+00:00 ContainerStream: 
+2026-07-07T07:04:19.5800195+00:00 ContainerStream: npm start
+2026-07-07T07:04:20.3461428+00:00 ContainerStream: npm info using npm@10.9.2
+2026-07-07T07:04:20.3465051+00:00 ContainerStream: npm info using node@v24.15.0
+2026-07-07T07:04:21.4829095+00:00 ContainerStream: 
+2026-07-07T07:04:21.4829800+00:00 ContainerStream: > employee-management-portal@1.0.0 start
+2026-07-07T07:04:21.4829867+00:00 ContainerStream: > node app.js
+2026-07-07T07:04:21.4829901+00:00 ContainerStream: 
+2026-07-07T07:04:21.5731702+00:00 ContainerStream: node:internal/modules/cjs/loader:1479
+2026-07-07T07:04:21.5732385+00:00 ContainerStream:   throw err;
+2026-07-07T07:04:21.5732434+00:00 ContainerStream:   ^
+2026-07-07T07:04:21.5732469+00:00 ContainerStream: 
+2026-07-07T07:04:21.5732507+00:00 ContainerStream: Error: Cannot find module 'dotenv'
+2026-07-07T07:04:21.5732545+00:00 ContainerStream: Require stack:
+2026-07-07T07:04:21.5732705+00:00 ContainerStream: - /home/site/wwwroot/app.js
+2026-07-07T07:04:21.5732746+00:00 ContainerStream:     at Module._resolveFilename (node:internal/modules/cjs/loader:1476:15)
+2026-07-07T07:04:21.5732811+00:00 ContainerStream:     at wrapResolveFilename (node:internal/modules/cjs/loader:1049:27)
+2026-07-07T07:04:21.5732848+00:00 ContainerStream:     at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1073:10)
+2026-07-07T07:04:21.5732887+00:00 ContainerStream:     at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1094:12)
+2026-07-07T07:04:21.5732923+00:00 ContainerStream:     at Module._load (node:internal/modules/cjs/loader:1262:25)
+2026-07-07T07:04:21.5732962+00:00 ContainerStream:     at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+2026-07-07T07:04:21.5732996+00:00 ContainerStream:     at Module.require (node:internal/modules/cjs/loader:1576:12)
+2026-07-07T07:04:21.5733047+00:00 ContainerStream:     at require (node:internal/modules/helpers:153:16)
+2026-07-07T07:04:21.5733084+00:00 ContainerStream:     at Object.<anonymous> (/home/site/wwwroot/app.js:1:1)
+2026-07-07T07:04:21.5733119+00:00 ContainerStream:     at Module._compile (node:internal/modules/cjs/loader:1830:14) {
+2026-07-07T07:04:21.5733301+00:00 ContainerStream:   code: 'MODULE_NOT_FOUND',
+2026-07-07T07:04:21.5733337+00:00 ContainerStream:   requireStack: [ '/home/site/wwwroot/app.js' ]
+2026-07-07T07:04:21.5733369+00:00 ContainerStream: }
+2026-07-07T07:04:21.5733413+00:00 ContainerStream: 
+2026-07-07T07:04:21.5733445+00:00 ContainerStream: Node.js v24.15.0
+2026-07-07T07:04:21.6350727+00:00 ContainerStatus: Container has finished running with exit code: 1.
+2026-07-07T07:04:21.6377397+00:00 ContainerStatus: Container is terminating. Grace period: 5 seconds.
+2026-07-07T07:04:21.6387953+00:00 ContainerStatus: Stop and delete container. Retry count = 0
+2026-07-07T07:04:21.6389061+00:00 ContainerStatus: Stopping container: 0b10c09ac6aa_employee-portal-pranjal.
+2026-07-07T07:04:21.6666252+00:00 ContainerStatus: Deleting container: 0b10c09ac6aa_employee-portal-pranjal. Retry count = 0
+2026-07-07T07:04:21.8121319+00:00 ContainerStatus: Container spec TerminationMessagePolicy  path 
+2026-07-07T07:04:21.8123392+00:00 ContainerStatus: Container is terminated. Total time elapsed: 174 ms.
+2026-07-07T07:04:21.8129654+00:00 ContainerStatus: Site container: employee-portal-pranjal terminated during site startup.
+2026-07-07T07:04:21.8148004+00:00 ContainerStatus: State: Stopping, Action: CancellingStartup, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Site container: employee-portal-pranjal terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-07-07T07:04:21.8368943+00:00 ContainerStatus: Site startup probe failed after 11.4941102 seconds.
+2026-07-07T07:04:21.9238581+00:00 ContainerStatus: State: Stopping, Action: CancellingStartup, LastError: ContainerTimeout, LastErrorTimestamp: 07/07/2026 07:04:21, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: employee-portal-pranjal terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-07-07T07:04:21.9332063+00:00 ContainerStatus: Failed to start site. Revert by stopping site.
+2026-07-07T07:04:21.9338594+00:00 ContainerStatus: State: Stopping, Action: StoppingSite, LastError: ContainerTimeout, LastErrorTimestamp: 07/07/2026 07:04:21, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: employee-portal-pranjal terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-07-07T07:04:21.9422109+00:00 ContainerStatus: State: Stopping, Action: StoppingSiteContainers, LastError: ContainerTimeout, LastErrorTimestamp: 07/07/2026 07:04:21, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: employee-portal-pranjal terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-07-07T07:04:21.9423229+00:00 ContainerStatus: Site: employee-portal-pranjal stopped.
+========== New Cold Start Attempt (2026-07-07T07:09:53.9426105+00:00) ==========
+2026-07-07T07:09:53.9426105+00:00 ContainerStatus: State: Starting, Action: EstablishingSiteNetworks, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: , DetailsLevel: INFO
+2026-07-07T07:09:54.7071872+00:00 ContainerStatus: State: Starting, Action: StartingSiteContainers, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: , DetailsLevel: INFO
+2026-07-07T07:09:54.7075392+00:00 ContainerStatus: Container start method called.
+2026-07-07T07:09:54.7086020+00:00 ContainerStatus: State: Starting, Action: PullingImage, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Pulling image 10.1.0.7:13209/appsvc/node:24-lts_20260504.4.tuxprod for employee-portal-pranjal., DetailsLevel: INFO
+2026-07-07T07:09:54.7089228+00:00 ContainerStatus: Establishing network.
+2026-07-07T07:09:54.7090873+00:00 ContainerStatus: Pulling image: appsvc/node:24-lts_20260504.4.tuxprod.
+2026-07-07T07:09:56.3140132+00:00 ContainerStatus: Image appsvc/node:24-lts_20260504.4.tuxprod is pulled from registry 10.1.0.7:13209
+2026-07-07T07:09:56.3238769+00:00 ContainerStatus: Container is starting.
+2026-07-07T07:09:56.3239917+00:00 ContainerStatus: State: Starting, Action: MountingVolumes, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Mounting volumes for employee-portal-pranjal., DetailsLevel: INFO
+2026-07-07T07:09:56.3241186+00:00 ContainerStatus: Establishing user namespace if not established already.
+2026-07-07T07:09:56.3242326+00:00 ContainerStatus: Establishing network if not established already.
+2026-07-07T07:09:56.3243510+00:00 ContainerStatus: Mounting volumes.
+2026-07-07T07:09:56.3255226+00:00 ContainerStatus: Nested mountpoint 
+2026-07-07T07:09:56.3288726+00:00 ContainerStatus: Nested mountpoint volatile/logs
+2026-07-07T07:09:56.3356588+00:00 ContainerStatus: Nested mountpoint 
+2026-07-07T07:09:56.3379199+00:00 ContainerStatus: Nested mountpoint 
+2026-07-07T07:09:56.3445359+00:00 ContainerStatus: Nested mountpoint 
+2026-07-07T07:09:56.3461590+00:00 ContainerStatus: Nested mountpoint 
+2026-07-07T07:09:56.5989106+00:00 ContainerStatus: State: Starting, Action: CreatingContainer, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Finished pulling container image and mounting volumes for employee-portal-pranjal. Allocatinng the rest of the container resources to finish container creation., DetailsLevel: INFO
+2026-07-07T07:09:56.5990557+00:00 ContainerStatus: Creating container.
+2026-07-07T07:09:56.5991796+00:00 ContainerStatus: Creating pipes for streaming container io.
+2026-07-07T07:09:56.5992875+00:00 ContainerStatus: Creating stdout named pipe at /podr/container/pipe/25136218cdf9_employee-portal-pranjal/stdout_934cd268d46541a9b00d49b32b62e6d0.
+2026-07-07T07:09:56.6065360+00:00 ContainerStatus: Successfully created stdout named pipe at: /podr/container/pipe/25136218cdf9_employee-portal-pranjal/stdout_934cd268d46541a9b00d49b32b62e6d0.
+2026-07-07T07:09:56.6067766+00:00 ContainerStatus: Opening named pipe /podr/container/pipe/25136218cdf9_employee-portal-pranjal/stdout_934cd268d46541a9b00d49b32b62e6d0 for reading in non-blocking mode.
+2026-07-07T07:09:56.6069236+00:00 ContainerStatus: Successfully opened named pipe: /podr/container/pipe/25136218cdf9_employee-portal-pranjal/stdout_934cd268d46541a9b00d49b32b62e6d0.
+2026-07-07T07:09:56.6070720+00:00 ContainerStatus: Successfully removed non-blocking flag from /podr/container/pipe/25136218cdf9_employee-portal-pranjal/stdout_934cd268d46541a9b00d49b32b62e6d0.
+2026-07-07T07:09:56.6075420+00:00 ContainerStatus: Creating stderr named pipe at /podr/container/pipe/25136218cdf9_employee-portal-pranjal/stderr_54a028d0a1df4e459901a6150711b85e.
+2026-07-07T07:09:56.6082947+00:00 ContainerStatus: Successfully created stderr named pipe at: /podr/container/pipe/25136218cdf9_employee-portal-pranjal/stderr_54a028d0a1df4e459901a6150711b85e.
+2026-07-07T07:09:56.6085040+00:00 ContainerStatus: Opening named pipe /podr/container/pipe/25136218cdf9_employee-portal-pranjal/stderr_54a028d0a1df4e459901a6150711b85e for reading in non-blocking mode.
+2026-07-07T07:09:56.6087730+00:00 ContainerStatus: Successfully opened named pipe: /podr/container/pipe/25136218cdf9_employee-portal-pranjal/stderr_54a028d0a1df4e459901a6150711b85e.
+2026-07-07T07:09:56.6089014+00:00 ContainerStatus: Successfully removed non-blocking flag from /podr/container/pipe/25136218cdf9_employee-portal-pranjal/stderr_54a028d0a1df4e459901a6150711b85e.
+2026-07-07T07:09:56.6098497+00:00 ContainerStatus: Creating container with image: appsvc/node:24-lts_20260504.4.tuxprod from registry: 10.1.0.7:13209 and fully qualified image name: 10.1.0.7:13209/appsvc/node:24-lts_20260504.4.tuxprod
+2026-07-07T07:09:57.5081745+00:00 ContainerStatus: Starting container: 25136218cdf9_employee-portal-pranjal.
+2026-07-07T07:09:57.5358879+00:00 ContainerStatus: Starting watchers and probes.
+2026-07-07T07:09:57.5467165+00:00 ContainerStatus: Starting metrics collection.
+2026-07-07T07:09:57.5483797+00:00 ContainerStatus: Container is running.
+2026-07-07T07:09:57.5489267+00:00 ContainerStatus: State: Starting, Action: CreatingContainer, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Container employee-portal-pranjal successfully created and is running., DetailsLevel: INFO
+2026-07-07T07:09:57.5846493+00:00 ContainerStatus: Container start method finished after 2876 ms.
+2026-07-07T07:09:57.5852108+00:00 ContainerStatus: State: Starting, Action: InitiatingSiteWarmUpProbe, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Container employee-portal-pranjal successfully created and is running., DetailsLevel: INFO
+2026-07-07T07:09:57.5853008+00:00 ContainerStatus: State: Starting, Action: WaitingForSiteWarmUpProbeSuccess, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Pinging warmup path to ensure container is ready to receive requests., DetailsLevel: INFO
+2026-07-07T07:09:58.6174922+00:00 ContainerStream:    _____                               
+2026-07-07T07:09:58.6203441+00:00 ContainerStream:   /  _  \ __________ _________   ____  
+2026-07-07T07:09:58.6203557+00:00 ContainerStream:  /  /_\  \\___   /  |  \_  __ \_/ __ \ 
+2026-07-07T07:09:58.6203597+00:00 ContainerStream: /    |    \/    /|  |  /|  | \/\  ___/ 
+2026-07-07T07:09:58.6203641+00:00 ContainerStream: \____|__  /_____ \____/ |__|    \___  >
+2026-07-07T07:09:58.6203675+00:00 ContainerStream:         \/      \/                  \/ 
+2026-07-07T07:09:58.6203720+00:00 ContainerStream: A P P   S E R V I C E   O N   L I N U X
+2026-07-07T07:09:58.6203754+00:00 ContainerStream: 
+2026-07-07T07:09:58.6203805+00:00 ContainerStream: Documentation    : http://aka.ms/webapp-linux
+2026-07-07T07:09:58.6203842+00:00 ContainerStream: NodeJS quickstart: https://aka.ms/node-qs
+2026-07-07T07:09:58.6203881+00:00 ContainerStream: NodeJS Version   : v24.15.0
+2026-07-07T07:09:58.6203915+00:00 ContainerStream: Instance Name    : 10-30-0-145
+2026-07-07T07:09:58.6203956+00:00 ContainerStream: Instance Id      : 9bcf6cec3fed46c7090fdc3fa5c67430c7b41c781e86a0ecbf9de328b07e736c
+2026-07-07T07:09:58.6203989+00:00 ContainerStream: 
+2026-07-07T07:09:58.6204031+00:00 ContainerStream: Note: Any data outside '/home' is not persisted
+2026-07-07T07:09:59.7429488+00:00 ContainerStream:  * Starting OpenBSD Secure Shell server sshd
+2026-07-07T07:09:59.7614068+00:00 ContainerStream:    ...done.
+2026-07-07T07:09:59.7779596+00:00 ContainerStream: WEBSITES_INCLUDE_CLOUD_CERTS is not set to true.
+2026-07-07T07:09:59.8177405+00:00 ContainerStream: Updating certificates in /etc/ssl/certs...
+2026-07-07T07:10:10.8549205+00:00 ContainerStream: rehash: warning: skipping duplicate certificate in SSLcom-TLS-Root-2022-ECC.pem
+2026-07-07T07:10:10.8595138+00:00 ContainerStream: rehash: warning: skipping duplicate certificate in SSLcom-TLS-Root-2022-RSA.pem
+2026-07-07T07:10:11.2642922+00:00 ContainerStream: rehash: warning: skipping ca-certificates.crt,it does not contain exactly one certificate or CRL
+2026-07-07T07:10:11.7293759+00:00 ContainerStream: 4 added, 0 removed; done.
+2026-07-07T07:10:11.7303384+00:00 ContainerStream: Running hooks in /etc/ca-certificates/update.d...
+2026-07-07T07:10:11.7347249+00:00 ContainerStream: done.
+2026-07-07T07:10:11.7500483+00:00 ContainerStream: CA certificates copied and updated successfully.
+2026-07-07T07:10:12.5226890+00:00 ContainerStream:  * Starting periodic command scheduler cron
+2026-07-07T07:10:12.5417859+00:00 ContainerStream:    ...done.
+2026-07-07T07:10:13.9983269+00:00 ContainerStream: Could not find build manifest file at '/home/site/wwwroot/oryx-manifest.toml'
+2026-07-07T07:10:13.9983839+00:00 ContainerStream: Could not find operation ID in manifest. Generating an operation id...
+2026-07-07T07:10:13.9984167+00:00 ContainerStream: Build Operation ID: 7b6ea5ba-113d-4fe5-b05d-3aabff1ce3ac
+2026-07-07T07:10:14.6827660+00:00 ContainerStream: Environment Variables for Application Insight's IPA Codeless Configuration exists..
+2026-07-07T07:10:14.8268294+00:00 ContainerStream: Writing output script to '/opt/startup/startup.sh'
+2026-07-07T07:10:15.0310057+00:00 ContainerStream: Running #!/bin/sh
+2026-07-07T07:10:15.0311021+00:00 ContainerStream: 
+2026-07-07T07:10:15.0311067+00:00 ContainerStream: # Enter the source directory to make sure the script runs where the user expects
+2026-07-07T07:10:15.0311107+00:00 ContainerStream: cd "/home/site/wwwroot"
+2026-07-07T07:10:15.0311132+00:00 ContainerStream: 
+2026-07-07T07:10:15.0311158+00:00 ContainerStream: export NODE_PATH=/usr/local/lib/node_modules:$NODE_PATH
+2026-07-07T07:10:15.0311184+00:00 ContainerStream: if [ -z "$PORT" ]; then
+2026-07-07T07:10:15.0311209+00:00 ContainerStream: 		export PORT=8080
+2026-07-07T07:10:15.0311243+00:00 ContainerStream: fi
+2026-07-07T07:10:15.0311267+00:00 ContainerStream: 
+2026-07-07T07:10:15.0311290+00:00 ContainerStream: npm start
+2026-07-07T07:10:16.3556449+00:00 ContainerStream: npm info using npm@10.9.2
+2026-07-07T07:10:16.3574038+00:00 ContainerStream: npm info using node@v24.15.0
+2026-07-07T07:10:18.1954371+00:00 ContainerStream: 
+2026-07-07T07:10:18.1954942+00:00 ContainerStream: > employee-management-portal@1.0.0 start
+2026-07-07T07:10:18.1955002+00:00 ContainerStream: > node app.js
+2026-07-07T07:10:18.1955042+00:00 ContainerStream: 
+2026-07-07T07:10:18.8914712+00:00 ContainerStream: node:internal/modules/cjs/loader:1479
+2026-07-07T07:10:18.8915009+00:00 ContainerStream:   throw err;
+2026-07-07T07:10:18.8915058+00:00 ContainerStream:   ^
+2026-07-07T07:10:18.8915097+00:00 ContainerStream: 
+2026-07-07T07:10:18.8915133+00:00 ContainerStream: Error: Cannot find module 'dotenv'
+2026-07-07T07:10:18.8915170+00:00 ContainerStream: Require stack:
+2026-07-07T07:10:18.8915205+00:00 ContainerStream: - /home/site/wwwroot/app.js
+2026-07-07T07:10:18.8915240+00:00 ContainerStream:     at Module._resolveFilename (node:internal/modules/cjs/loader:1476:15)
+2026-07-07T07:10:18.8915295+00:00 ContainerStream:     at wrapResolveFilename (node:internal/modules/cjs/loader:1049:27)
+2026-07-07T07:10:18.8915335+00:00 ContainerStream:     at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1073:10)
+2026-07-07T07:10:18.8915373+00:00 ContainerStream:     at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1094:12)
+2026-07-07T07:10:18.8915411+00:00 ContainerStream:     at Module._load (node:internal/modules/cjs/loader:1262:25)
+2026-07-07T07:10:18.8915450+00:00 ContainerStream:     at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+2026-07-07T07:10:18.8915488+00:00 ContainerStream:     at Module.require (node:internal/modules/cjs/loader:1576:12)
+2026-07-07T07:10:18.8915535+00:00 ContainerStream:     at require (node:internal/modules/helpers:153:16)
+2026-07-07T07:10:18.8915575+00:00 ContainerStream:     at Object.<anonymous> (/home/site/wwwroot/app.js:1:1)
+2026-07-07T07:10:18.8915613+00:00 ContainerStream:     at Module._compile (node:internal/modules/cjs/loader:1830:14) {
+2026-07-07T07:10:18.8915668+00:00 ContainerStream:   code: 'MODULE_NOT_FOUND',
+2026-07-07T07:10:18.8915703+00:00 ContainerStream:   requireStack: [ '/home/site/wwwroot/app.js' ]
+2026-07-07T07:10:18.8915739+00:00 ContainerStream: }
+2026-07-07T07:10:18.8915783+00:00 ContainerStream: 
+2026-07-07T07:10:18.8915817+00:00 ContainerStream: Node.js v24.15.0
+2026-07-07T07:10:18.8916149+00:00 ContainerStream: npm http fetch GET 200 https://registry.npmjs.org/npm 860ms
+2026-07-07T07:10:18.8916189+00:00 ContainerStream: npm notice
+2026-07-07T07:10:18.8916227+00:00 ContainerStream: npm notice New major version of npm available! 10.9.2 -> 11.18.0
+2026-07-07T07:10:18.8916265+00:00 ContainerStream: npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.18.0
+2026-07-07T07:10:18.8916304+00:00 ContainerStream: npm notice To update run: npm install -g npm@11.18.0
+2026-07-07T07:10:18.8916349+00:00 ContainerStream: npm notice
+2026-07-07T07:10:18.9054798+00:00 ContainerStatus: Container has finished running with exit code: 1.
+2026-07-07T07:10:18.9056534+00:00 ContainerStatus: Container is terminating. Grace period: 5 seconds.
+2026-07-07T07:10:18.9264634+00:00 ContainerStatus: Stop and delete container. Retry count = 0
+2026-07-07T07:10:18.9265348+00:00 ContainerStatus: Stopping container: 25136218cdf9_employee-portal-pranjal.
+2026-07-07T07:10:19.0146017+00:00 ContainerStatus: Deleting container: 25136218cdf9_employee-portal-pranjal. Retry count = 0
+2026-07-07T07:10:21.1533432+00:00 ContainerStatus: Container spec TerminationMessagePolicy  path 
+2026-07-07T07:10:21.1547197+00:00 ContainerStatus: Container is terminated. Total time elapsed: 2246 ms.
+2026-07-07T07:10:21.1557453+00:00 ContainerStatus: Site container: employee-portal-pranjal terminated during site startup.
+2026-07-07T07:10:21.1575626+00:00 ContainerStatus: State: Stopping, Action: CancellingStartup, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Site container: employee-portal-pranjal terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-07-07T07:10:21.1917936+00:00 ContainerStatus: Site startup probe failed after 23.5971207 seconds.
+2026-07-07T07:10:21.3008538+00:00 ContainerStatus: State: Stopping, Action: CancellingStartup, LastError: ContainerTimeout, LastErrorTimestamp: 07/07/2026 07:10:21, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: employee-portal-pranjal terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-07-07T07:10:21.3091246+00:00 ContainerStatus: Failed to start site. Revert by stopping site.
+2026-07-07T07:10:21.3100727+00:00 ContainerStatus: State: Stopping, Action: StoppingSite, LastError: ContainerTimeout, LastErrorTimestamp: 07/07/2026 07:10:21, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: employee-portal-pranjal terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-07-07T07:10:21.3104740+00:00 ContainerStatus: State: Stopping, Action: StoppingSiteContainers, LastError: ContainerTimeout, LastErrorTimestamp: 07/07/2026 07:10:21, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: employee-portal-pranjal terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-07-07T07:10:21.3105032+00:00 ContainerStatus: Site: employee-portal-pranjal stopped.
+========== New Cold Start Attempt (2026-07-07T07:10:21.3213911+00:00) ==========
+2026-07-07T07:10:21.3213911+00:00 ContainerStatus: State: Stopping, Action: UnmountingVolumes, LastError: ContainerTimeout, LastErrorTimestamp: 07/07/2026 07:10:21, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: employee-portal-pranjal terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-07-07T07:10:21.9348915+00:00 ContainerStatus: State: Stopping, Action: StoppingSiteNetworks, LastError: ContainerTimeout, LastErrorTimestamp: 07/07/2026 07:10:21, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: employee-portal-pranjal terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-07-07T07:10:22.6339207+00:00 ContainerStatus: State: Stopped, Action: None, LastError: ContainerTimeout, LastErrorTimestamp: 07/07/2026 07:10:21, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site stopped at 07/07/2026 07:10:22 (UTC), DetailsLevel: ERR
+2026-07-07T07:10:24.2474677+00:00 ContainerStatus: State: Stopped, Action: None, LastError: ContainerTimeout, LastErrorTimestamp: 07/07/2026 07:10:21, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site stopped at 07/07/2026 07:10:22 (UTC), DetailsLevel: ERR
+2026-07-07T07:10:30.3635710+00:00 ContainerStatus: State: Starting, Action: EstablishingSiteNetworks, LastError: ContainerTimeout, LastErrorTimestamp: 07/07/2026 07:10:21, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site stopped at 07/07/2026 07:10:22 (UTC), DetailsLevel: ERR
+2026-07-07T07:10:32.0891862+00:00 ContainerStatus: State: Starting, Action: StartingSiteContainers, LastError: ContainerTimeout, LastErrorTimestamp: 07/07/2026 07:10:21, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site stopped at 07/07/2026 07:10:22 (UTC), DetailsLevel: ERR
+2026-07-07T07:10:32.0892991+00:00 ContainerStatus: Container start method called.
+2026-07-07T07:10:32.0893577+00:00 ContainerStatus: State: Starting, Action: PullingImage, LastError: ContainerTimeout, LastErrorTimestamp: 07/07/2026 07:10:21, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Pulling image 10.1.0.7:13209/appsvc/node:24-lts_20260504.4.tuxprod for employee-portal-pranjal., DetailsLevel: INFO
+2026-07-07T07:10:32.0894259+00:00 ContainerStatus: Establishing network.
+2026-07-07T07:10:32.0894961+00:00 ContainerStatus: Pulling image: appsvc/node:24-lts_20260504.4.tuxprod.
+2026-07-07T07:10:33.5288271+00:00 ContainerStatus: Container is starting.
+2026-07-07T07:10:33.5289242+00:00 ContainerStatus: State: Starting, Action: MountingVolumes, LastError: ContainerTimeout, LastErrorTimestamp: 07/07/2026 07:10:21, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Mounting volumes for employee-portal-pranjal., DetailsLevel: INFO
+2026-07-07T07:10:33.5297084+00:00 ContainerStatus: Establishing user namespace if not established already.
+2026-07-07T07:10:33.5298572+00:00 ContainerStatus: Establishing network if not established already.
+2026-07-07T07:10:33.5299777+00:00 ContainerStatus: Mounting volumes.
+2026-07-07T07:10:33.5301351+00:00 ContainerStatus: Nested mountpoint 
+2026-07-07T07:10:33.5328252+00:00 ContainerStatus: Nested mountpoint volatile/logs
+2026-07-07T07:10:33.5475672+00:00 ContainerStatus: Nested mountpoint 
+2026-07-07T07:10:33.5644739+00:00 ContainerStatus: Nested mountpoint 
+2026-07-07T07:10:33.5950004+00:00 ContainerStatus: Nested mountpoint 
+2026-07-07T07:10:33.8275021+00:00 ContainerStatus: Nested mountpoint 
+2026-07-07T07:10:34.5942601+00:00 ContainerStatus: State: Starting, Action: CreatingContainer, LastError: ContainerTimeout, LastErrorTimestamp: 07/07/2026 07:10:21, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Finished pulling container image and mounting volumes for employee-portal-pranjal. Allocatinng the rest of the container resources to finish container creation., DetailsLevel: INFO
+2026-07-07T07:10:34.5944046+00:00 ContainerStatus: Creating container.
+2026-07-07T07:10:34.5945125+00:00 ContainerStatus: Creating pipes for streaming container io.
+2026-07-07T07:10:34.5946206+00:00 ContainerStatus: Creating stdout named pipe at /podr/container/pipe/2aec1316e140_employee-portal-pranjal/stdout_4c57fb29c417455eac3f890d2bf7f668.
+2026-07-07T07:10:34.5948480+00:00 ContainerStatus: Successfully created stdout named pipe at: /podr/container/pipe/2aec1316e140_employee-portal-pranjal/stdout_4c57fb29c417455eac3f890d2bf7f668.
+2026-07-07T07:10:34.5949598+00:00 ContainerStatus: Opening named pipe /podr/container/pipe/2aec1316e140_employee-portal-pranjal/stdout_4c57fb29c417455eac3f890d2bf7f668 for reading in non-blocking mode.
+2026-07-07T07:10:34.5950964+00:00 ContainerStatus: Successfully opened named pipe: /podr/container/pipe/2aec1316e140_employee-portal-pranjal/stdout_4c57fb29c417455eac3f890d2bf7f668.
+2026-07-07T07:10:34.5951855+00:00 ContainerStatus: Successfully removed non-blocking flag from /podr/container/pipe/2aec1316e140_employee-portal-pranjal/stdout_4c57fb29c417455eac3f890d2bf7f668.
+2026-07-07T07:10:34.6116803+00:00 ContainerStatus: Creating stderr named pipe at /podr/container/pipe/2aec1316e140_employee-portal-pranjal/stderr_34d36fe454d74748b4e69f73a6e74110.
+2026-07-07T07:10:34.6119097+00:00 ContainerStatus: Successfully created stderr named pipe at: /podr/container/pipe/2aec1316e140_employee-portal-pranjal/stderr_34d36fe454d74748b4e69f73a6e74110.
+2026-07-07T07:10:34.6120216+00:00 ContainerStatus: Opening named pipe /podr/container/pipe/2aec1316e140_employee-portal-pranjal/stderr_34d36fe454d74748b4e69f73a6e74110 for reading in non-blocking mode.
+2026-07-07T07:10:34.6121612+00:00 ContainerStatus: Successfully opened named pipe: /podr/container/pipe/2aec1316e140_employee-portal-pranjal/stderr_34d36fe454d74748b4e69f73a6e74110.
+2026-07-07T07:10:34.6123602+00:00 ContainerStatus: Successfully removed non-blocking flag from /podr/container/pipe/2aec1316e140_employee-portal-pranjal/stderr_34d36fe454d74748b4e69f73a6e74110.
+2026-07-07T07:10:34.6125521+00:00 ContainerStatus: Creating container with image: appsvc/node:24-lts_20260504.4.tuxprod from registry: 10.1.0.7:13209 and fully qualified image name: 10.1.0.7:13209/appsvc/node:24-lts_20260504.4.tuxprod
+2026-07-07T07:10:34.9685154+00:00 ContainerStatus: Starting container: 2aec1316e140_employee-portal-pranjal.
+2026-07-07T07:10:35.0122549+00:00 ContainerStatus: Starting watchers and probes.
+2026-07-07T07:10:35.0125288+00:00 ContainerStatus: Starting metrics collection.
+2026-07-07T07:10:35.0127054+00:00 ContainerStatus: Container is running.
+2026-07-07T07:10:35.0128142+00:00 ContainerStatus: State: Starting, Action: CreatingContainer, LastError: ContainerTimeout, LastErrorTimestamp: 07/07/2026 07:10:21, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Container employee-portal-pranjal successfully created and is running., DetailsLevel: INFO
+2026-07-07T07:10:35.0513081+00:00 ContainerStatus: Container start method finished after 2961 ms.
+2026-07-07T07:10:35.0516442+00:00 ContainerStatus: State: Starting, Action: InitiatingSiteWarmUpProbe, LastError: ContainerTimeout, LastErrorTimestamp: 07/07/2026 07:10:21, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Container employee-portal-pranjal successfully created and is running., DetailsLevel: INFO
+2026-07-07T07:10:35.0516705+00:00 ContainerStatus: State: Starting, Action: WaitingForSiteWarmUpProbeSuccess, LastError: ContainerTimeout, LastErrorTimestamp: 07/07/2026 07:10:21, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Pinging warmup path to ensure container is ready to receive requests., DetailsLevel: INFO
+2026-07-07T07:10:35.0994108+00:00 ContainerStream:    _____                               
+2026-07-07T07:10:35.0994466+00:00 ContainerStream:   /  _  \ __________ _________   ____  
+2026-07-07T07:10:35.0994565+00:00 ContainerStream:  /  /_\  \\___   /  |  \_  __ \_/ __ \ 
+2026-07-07T07:10:35.0994596+00:00 ContainerStream: /    |    \/    /|  |  /|  | \/\  ___/ 
+2026-07-07T07:10:35.0994626+00:00 ContainerStream: \____|__  /_____ \____/ |__|    \___  >
+2026-07-07T07:10:35.0994655+00:00 ContainerStream:         \/      \/                  \/ 
+2026-07-07T07:10:35.0994685+00:00 ContainerStream: A P P   S E R V I C E   O N   L I N U X
+2026-07-07T07:10:35.0994712+00:00 ContainerStream: 
+2026-07-07T07:10:35.0994743+00:00 ContainerStream: Documentation    : http://aka.ms/webapp-linux
+2026-07-07T07:10:35.0994772+00:00 ContainerStream: NodeJS quickstart: https://aka.ms/node-qs
+2026-07-07T07:10:35.0994801+00:00 ContainerStream: NodeJS Version   : v24.15.0
+2026-07-07T07:10:35.0994830+00:00 ContainerStream: Instance Name    : 10-30-0-145
+2026-07-07T07:10:35.0994869+00:00 ContainerStream: Instance Id      : 9bcf6cec3fed46c7090fdc3fa5c67430c7b41c781e86a0ecbf9de328b07e736c
+2026-07-07T07:10:35.0994915+00:00 ContainerStream: 
+2026-07-07T07:10:35.0994945+00:00 ContainerStream: Note: Any data outside '/home' is not persisted
+2026-07-07T07:10:37.0589453+00:00 ContainerStream:  * Starting OpenBSD Secure Shell server sshd
+2026-07-07T07:10:37.0901230+00:00 ContainerStream:    ...done.
+2026-07-07T07:10:37.0998261+00:00 ContainerStream: WEBSITES_INCLUDE_CLOUD_CERTS is not set to true.
+2026-07-07T07:10:37.1294266+00:00 ContainerStream: Updating certificates in /etc/ssl/certs...
+2026-07-07T07:10:52.7738676+00:00 ContainerStream: rehash: warning: skipping duplicate certificate in SSLcom-TLS-Root-2022-ECC.pem
+2026-07-07T07:10:52.7750462+00:00 ContainerStream: rehash: warning: skipping duplicate certificate in SSLcom-TLS-Root-2022-RSA.pem
+2026-07-07T07:10:52.9424302+00:00 ContainerStream: rehash: warning: skipping ca-certificates.crt,it does not contain exactly one certificate or CRL
+2026-07-07T07:10:52.9996394+00:00 ContainerStream: 4 added, 0 removed; done.
+2026-07-07T07:10:52.9996703+00:00 ContainerStream: Running hooks in /etc/ca-certificates/update.d...
+2026-07-07T07:10:53.0419304+00:00 ContainerStream: done.
+2026-07-07T07:10:53.0701694+00:00 ContainerStream: CA certificates copied and updated successfully.
+2026-07-07T07:10:55.9328155+00:00 ContainerStream:  * Starting periodic command scheduler cron
+2026-07-07T07:10:55.9490701+00:00 ContainerStream:    ...done.
+2026-07-07T07:10:56.7962248+00:00 ContainerStream: Could not find build manifest file at '/home/site/wwwroot/oryx-manifest.toml'
+2026-07-07T07:10:56.7964057+00:00 ContainerStream: Could not find operation ID in manifest. Generating an operation id...
+2026-07-07T07:10:56.7970274+00:00 ContainerStream: Build Operation ID: af71e7d3-cfd6-4e35-b674-fb460af32ff6
+2026-07-07T07:10:57.5599173+00:00 ContainerStream: Environment Variables for Application Insight's IPA Codeless Configuration exists..
+2026-07-07T07:10:57.7120925+00:00 ContainerStream: Writing output script to '/opt/startup/startup.sh'
+2026-07-07T07:10:57.8799456+00:00 ContainerStream: Running #!/bin/sh
+2026-07-07T07:10:57.8806430+00:00 ContainerStream: 
+2026-07-07T07:10:57.8806480+00:00 ContainerStream: # Enter the source directory to make sure the script runs where the user expects
+2026-07-07T07:10:57.8806511+00:00 ContainerStream: cd "/home/site/wwwroot"
+2026-07-07T07:10:57.8806539+00:00 ContainerStream: 
+2026-07-07T07:10:57.8807611+00:00 ContainerStream: export NODE_PATH=/usr/local/lib/node_modules:$NODE_PATH
+2026-07-07T07:10:57.8807649+00:00 ContainerStream: if [ -z "$PORT" ]; then
+2026-07-07T07:10:57.8807753+00:00 ContainerStream: 		export PORT=8080
+2026-07-07T07:10:57.8807777+00:00 ContainerStream: fi
+2026-07-07T07:10:57.8807802+00:00 ContainerStream: 
+2026-07-07T07:10:57.8813399+00:00 ContainerStream: npm start
+2026-07-07T07:10:58.4794096+00:00 ContainerStream: npm info using npm@10.9.2
+2026-07-07T07:10:58.4794684+00:00 ContainerStream: npm info using node@v24.15.0
+2026-07-07T07:10:59.4064513+00:00 ContainerStream: 
+2026-07-07T07:10:59.4065120+00:00 ContainerStream: > employee-management-portal@1.0.0 start
+2026-07-07T07:10:59.4065155+00:00 ContainerStream: > node app.js
+2026-07-07T07:10:59.4065179+00:00 ContainerStream: 
+2026-07-07T07:10:59.4745675+00:00 ContainerStream: node:internal/modules/cjs/loader:1479
+2026-07-07T07:10:59.4746205+00:00 ContainerStream:   throw err;
+2026-07-07T07:10:59.4746242+00:00 ContainerStream:   ^
+2026-07-07T07:10:59.4746269+00:00 ContainerStream: 
+2026-07-07T07:10:59.4746367+00:00 ContainerStream: Error: Cannot find module 'dotenv'
+2026-07-07T07:10:59.4746397+00:00 ContainerStream: Require stack:
+2026-07-07T07:10:59.4746425+00:00 ContainerStream: - /home/site/wwwroot/app.js
+2026-07-07T07:10:59.4746456+00:00 ContainerStream:     at Module._resolveFilename (node:internal/modules/cjs/loader:1476:15)
+2026-07-07T07:10:59.4746485+00:00 ContainerStream:     at wrapResolveFilename (node:internal/modules/cjs/loader:1049:27)
+2026-07-07T07:10:59.4746515+00:00 ContainerStream:     at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1073:10)
+2026-07-07T07:10:59.4746545+00:00 ContainerStream:     at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1094:12)
+2026-07-07T07:10:59.4746577+00:00 ContainerStream:     at Module._load (node:internal/modules/cjs/loader:1262:25)
+2026-07-07T07:10:59.4746603+00:00 ContainerStream:     at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+2026-07-07T07:10:59.4746632+00:00 ContainerStream:     at Module.require (node:internal/modules/cjs/loader:1576:12)
+2026-07-07T07:10:59.4746661+00:00 ContainerStream:     at require (node:internal/modules/helpers:153:16)
+2026-07-07T07:10:59.4746706+00:00 ContainerStream:     at Object.<anonymous> (/home/site/wwwroot/app.js:1:1)
+2026-07-07T07:10:59.4746734+00:00 ContainerStream:     at Module._compile (node:internal/modules/cjs/loader:1830:14) {
+2026-07-07T07:10:59.4746758+00:00 ContainerStream:   code: 'MODULE_NOT_FOUND',
+2026-07-07T07:10:59.4746782+00:00 ContainerStream:   requireStack: [ '/home/site/wwwroot/app.js' ]
+2026-07-07T07:10:59.4746805+00:00 ContainerStream: }
+2026-07-07T07:10:59.4746828+00:00 ContainerStream: 
+2026-07-07T07:10:59.4746851+00:00 ContainerStream: Node.js v24.15.0
+2026-07-07T07:10:59.5421480+00:00 ContainerStatus: Container has finished running with exit code: 1.
+2026-07-07T07:10:59.5422505+00:00 ContainerStatus: Container is terminating. Grace period: 5 seconds.
+2026-07-07T07:10:59.5428808+00:00 ContainerStatus: Stop and delete container. Retry count = 0
+2026-07-07T07:10:59.5429782+00:00 ContainerStatus: Stopping container: 2aec1316e140_employee-portal-pranjal.
+2026-07-07T07:10:59.5737235+00:00 ContainerStatus: Deleting container: 2aec1316e140_employee-portal-pranjal. Retry count = 0
+2026-07-07T07:11:00.0351075+00:00 ContainerStatus: Container spec TerminationMessagePolicy  path 
+2026-07-07T07:11:00.0369117+00:00 ContainerStatus: Container is terminated. Total time elapsed: 493 ms.
+2026-07-07T07:11:00.0370846+00:00 ContainerStatus: Site container: employee-portal-pranjal terminated during site startup.
+2026-07-07T07:11:00.0475117+00:00 ContainerStatus: State: Stopping, Action: CancellingStartup, LastError: ContainerTimeout, LastErrorTimestamp: 07/07/2026 07:10:21, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: employee-portal-pranjal terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-07-07T07:11:00.0555611+00:00 ContainerStatus: Site startup probe failed after 25.0032953 seconds.
+2026-07-07T07:11:00.1251025+00:00 ContainerStatus: State: Stopping, Action: CancellingStartup, LastError: ContainerTimeout, LastErrorTimestamp: 07/07/2026 07:11:00, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: employee-portal-pranjal terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-07-07T07:11:00.1451166+00:00 ContainerStatus: Failed to start site. Revert by stopping site.
+2026-07-07T07:11:00.1452509+00:00 ContainerStatus: State: Stopping, Action: StoppingSite, LastError: ContainerTimeout, LastErrorTimestamp: 07/07/2026 07:11:00, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: employee-portal-pranjal terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-07-07T07:11:00.1455195+00:00 ContainerStatus: State: Stopping, Action: StoppingSiteContainers, LastError: ContainerTimeout, LastErrorTimestamp: 07/07/2026 07:11:00, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: employee-portal-pranjal terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-07-07T07:11:00.1455390+00:00 ContainerStatus: Site: employee-portal-pranjal stopped.

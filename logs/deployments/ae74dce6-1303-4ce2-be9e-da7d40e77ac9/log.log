@@ -1,0 +1,185 @@
+2026-07-07T07:01:42.9611471Z,Updating submodules.,7a2df913-921b-479d-9dc7-c7cd58ffb69a,0
+2026-07-07T07:01:44.1166210Z,Preparing deployment for commit id 'ae74dce6-1'.,719f8153-f009-4a93-b6da-21d369da0881,0
+2026-07-07T07:01:44.3900827Z,PreDeployment: context.CleanOutputPath False,d869c81d-c938-498a-b436-0a32aa87abe3,0
+2026-07-07T07:01:44.5187812Z,PreDeployment: context.OutputPath /home/site/wwwroot,560eee69-d115-4edd-a8d8-ff8227553bb6,0
+2026-07-07T07:01:44.6562279Z,Generating deployment script.,a0486895-0084-41cf-b99f-8f30d4b9b51d,0
+2026-07-07T07:01:44.7807827Z,Running deployment command...,38dbed9f-a0a0-4204-8b23-8e28b7960d75,0
+	2026-07-07T07:01:44.7907155Z,Command: /opt/Kudu/Scripts/parallel_rsync.sh /tmp/zipdeploy/extracted /home/site/wwwroot 8 /tmp/ False True  ,,0
+	2026-07-07T07:01:44.8524029Z,Run rsync from: /tmp/zipdeploy/extracted/ to: /home/site/wwwroot/ in 8 parallel threads,,0
+	2026-07-07T07:01:44.8722681Z,Delete options: clean=False&comma; use manifest=True&comma; directory to ignore=,,0
+	2026-07-07T07:01:44.8837877Z,Prev manifest = /opt/Kudu/Scripts/firstDeploymentManifest and next /home/site/deployments/ae74dce6-1303-4ce2-be9e-da7d40e77ac9/manifest,,0
+	2026-07-07T07:01:44.8999136Z,Cleaning up /tmp//filelist.txt and /tmp//splits,,0
+	2026-07-07T07:01:44.9228300Z,Creating a list of all files at /tmp//filelist.txt,,0
+	2026-07-07T07:01:44.9585731Z,No directory to exclude.,,0
+	2026-07-07T07:01:44.9728664Z,Created /tmp//filelist.txt. Total number of files to be synced = 8.,,0
+	2026-07-07T07:01:44.9867921Z,Created batches from the list of files. Processing 2 files in each thread,,0
+	2026-07-07T07:01:44.9959499Z,Running rsync for filelist /tmp//splits/split.aa from /tmp/zipdeploy/extracted/ to /home/site/wwwroot/,,0
+	2026-07-07T07:01:45.0046798Z,Running rsync for filelist /tmp//splits/split.ab from /tmp/zipdeploy/extracted/ to /home/site/wwwroot/,,0
+	2026-07-07T07:01:45.0158586Z,Running rsync for filelist /tmp//splits/split.ac from /tmp/zipdeploy/extracted/ to /home/site/wwwroot/,,0
+	2026-07-07T07:01:45.0241901Z,Running rsync for filelist /tmp//splits/split.ad from /tmp/zipdeploy/extracted/ to /home/site/wwwroot/,,0
+	2026-07-07T07:01:45.0333671Z,rsync: [generator] recv_generator: failed to stat "/home/site/wwwroot/services\apimService.js": Invalid argument (22),,1
+	2026-07-07T07:01:45.0445105Z,rsync: [generator] recv_generator: failed to stat "/home/site/wwwroot/routes\employee.js": Invalid argument (22),,1
+	2026-07-07T07:01:45.0602032Z,rsync: [generator] recv_generator: failed to stat "/home/site/wwwroot/public\style.css": Invalid argument (22),,1
+	2026-07-07T07:01:45.0758993Z,rsync: [generator] recv_generator: failed to stat "/home/site/wwwroot/views\index.ejs": Invalid argument (22),,1
+	2026-07-07T07:01:45.0867306Z,rsync: [generator] recv_generator: failed to stat "/home/site/wwwroot/controllers\employeeController.js": Invalid argument (22),,1
+	2026-07-07T07:01:45.0974413Z,,,0
+	2026-07-07T07:01:45.1109674Z,,,0
+	2026-07-07T07:01:45.1295090Z,Number of files: 2 (reg: 2),,0
+	2026-07-07T07:01:45.1412730Z,Number of created files: 0,,0
+	2026-07-07T07:01:45.1523364Z,Number of deleted files: 0,,0
+	2026-07-07T07:01:45.1602193Z,Number of regular files transferred: 0,,0
+	2026-07-07T07:01:45.1700170Z,Total file size: 31.32K bytes,,0
+	2026-07-07T07:01:45.1798255Z,Total transferred file size: 0 bytes,,0
+	2026-07-07T07:01:45.1952278Z,Literal data: 0 bytes,,0
+	2026-07-07T07:01:45.2053299Z,Matched data: 0 bytes,,0
+	2026-07-07T07:01:45.2251070Z,File list size: 0,,0
+	2026-07-07T07:01:45.2350219Z,File list generation time: 0.001 seconds,,0
+	2026-07-07T07:01:45.2434393Z,Number of files: 2 (reg: 2),,0
+	2026-07-07T07:01:45.2551957Z,Number of created files: 0,,0
+	2026-07-07T07:01:45.2676186Z,Number of deleted files: 0,,0
+	2026-07-07T07:01:45.2818591Z,Number of regular files transferred: 0,,0
+	2026-07-07T07:01:45.2861535Z,rsync error: some files/attrs were not transferred (see previous errors) (code 23) at main.c(1338) [sender=3.2.7],,1
+	2026-07-07T07:01:45.2932107Z,Total file size: 2.28K bytes,,0
+	2026-07-07T07:01:45.3029561Z,Total transferred file size: 0 bytes,,0
+	2026-07-07T07:01:45.3121322Z,Literal data: 0 bytes,,0
+	2026-07-07T07:01:45.3206140Z,File list transfer time: 0.000 seconds,,0
+	2026-07-07T07:01:45.3290677Z,Total bytes sent: 145,,0
+	2026-07-07T07:01:45.3347497Z,rsync error: some files/attrs were not transferred (see previous errors) (code 23) at main.c(1338) [sender=3.2.7],,1
+	2026-07-07T07:01:45.3438331Z,rsync error: some files/attrs were not transferred (see previous errors) (code 23) at main.c(1338) [sender=3.2.7],,1
+	2026-07-07T07:01:45.3521476Z,rsync error: some files/attrs were not transferred (see previous errors) (code 23) at main.c(1338) [sender=3.2.7],,1
+	2026-07-07T07:01:45.3604350Z,rsync: [generator] recv_generator: failed to stat "/home/site/wwwroot/routes\employee.js": Invalid argument (22),,1
+	2026-07-07T07:01:45.3735857Z,rsync: [generator] recv_generator: failed to stat "/home/site/wwwroot/services\apimService.js": Invalid argument (22),,1
+	2026-07-07T07:01:45.3804837Z,Total bytes received: 19,,0
+	2026-07-07T07:01:45.3996843Z,rsync: [generator] recv_generator: failed to stat "/home/site/wwwroot/public\style.css": Invalid argument (22),,1
+	2026-07-07T07:01:45.4120103Z,,,0
+	2026-07-07T07:01:45.4151545Z,rsync: [generator] recv_generator: failed to stat "/home/site/wwwroot/views\index.ejs": Invalid argument (22),,1
+	2026-07-07T07:01:45.4494030Z,rsync: [generator] recv_generator: failed to stat "/home/site/wwwroot/controllers\employeeController.js": Invalid argument (22),,1
+	2026-07-07T07:01:45.4521151Z,sent 145 bytes  received 19 bytes  328.00 bytes/sec,,0
+	2026-07-07T07:01:45.4610200Z,rsync error: some files/attrs were not transferred (see previous errors) (code 23) at main.c(1338) [sender=3.2.7],,1
+	2026-07-07T07:01:45.4641955Z,total size is 31.32K  speedup is 190.96,,0
+	2026-07-07T07:01:45.4728933Z,rsync error: some files/attrs were not transferred (see previous errors) (code 23) at main.c(1338) [sender=3.2.7],,1
+	2026-07-07T07:01:45.4761802Z,Matched data: 0 bytes,,0
+	2026-07-07T07:01:45.4851874Z,rsync error: some files/attrs were not transferred (see previous errors) (code 23) at main.c(1338) [sender=3.2.7],,1
+	2026-07-07T07:01:45.4940535Z,rsync error: some files/attrs were not transferred (see previous errors) (code 23) at main.c(1338) [sender=3.2.7],,1
+	2026-07-07T07:01:45.5087361Z,File list size: 0,,0
+	2026-07-07T07:01:45.5206168Z,File list generation time: 0.001 seconds,,0
+	2026-07-07T07:01:45.5291041Z,File list transfer time: 0.000 seconds,,0
+	2026-07-07T07:01:45.5415698Z,Total bytes sent: 149,,0
+	2026-07-07T07:01:45.5511601Z,Total bytes received: 19,,0
+	2026-07-07T07:01:45.5622881Z,,,0
+	2026-07-07T07:01:45.5713721Z,sent 149 bytes  received 19 bytes  336.00 bytes/sec,,0
+	2026-07-07T07:01:45.5798791Z,total size is 2.28K  speedup is 13.58,,0
+	2026-07-07T07:01:45.5887544Z,Attempt 1: Rsync for filelist /tmp//splits/split.ab completed with exit code 23,,0
+	2026-07-07T07:01:45.5977619Z,Attempt 1: Rsync for filelist /tmp//splits/split.ac completed with exit code 23,,0
+	2026-07-07T07:01:45.6059429Z,,,0
+	2026-07-07T07:01:45.6190464Z,Number of files: 2 (reg: 2),,0
+	2026-07-07T07:01:45.6285288Z,Number of created files: 0,,0
+	2026-07-07T07:01:45.6510601Z,Number of deleted files: 0,,0
+	2026-07-07T07:01:45.6595729Z,Number of regular files transferred: 0,,0
+	2026-07-07T07:01:45.6684138Z,Total file size: 21.56K bytes,,0
+	2026-07-07T07:01:45.6803103Z,Total transferred file size: 0 bytes,,0
+	2026-07-07T07:01:45.6895340Z,Literal data: 0 bytes,,0
+	2026-07-07T07:01:45.6987560Z,Matched data: 0 bytes,,0
+	2026-07-07T07:01:45.7070963Z,File list size: 0,,0
+	2026-07-07T07:01:45.7204241Z,File list generation time: 0.001 seconds,,0
+	2026-07-07T07:01:45.7314298Z,File list transfer time: 0.000 seconds,,0
+	2026-07-07T07:01:45.7448692Z,Total bytes sent: 138,,0
+	2026-07-07T07:01:45.7564053Z,Total bytes received: 12,,0
+	2026-07-07T07:01:45.7687714Z,,,0
+	2026-07-07T07:01:45.7784287Z,sent 138 bytes  received 12 bytes  300.00 bytes/sec,,0
+	2026-07-07T07:01:45.7936320Z,total size is 21.56K  speedup is 143.76,,0
+	2026-07-07T07:01:45.8052761Z,Attempt 1: Rsync for filelist /tmp//splits/split.ad completed with exit code 23,,0
+	2026-07-07T07:01:45.8185025Z,,,0
+	2026-07-07T07:01:45.8300521Z,Number of files: 2 (reg: 2),,0
+	2026-07-07T07:01:45.8438836Z,Number of created files: 0,,0
+	2026-07-07T07:01:45.8600437Z,Number of deleted files: 0,,0
+	2026-07-07T07:01:45.8706671Z,Number of regular files transferred: 0,,0
+	2026-07-07T07:01:45.8860541Z,Total file size: 5.03K bytes,,0
+	2026-07-07T07:01:45.8962342Z,Total transferred file size: 0 bytes,,0
+	2026-07-07T07:01:45.9080642Z,Literal data: 0 bytes,,0
+	2026-07-07T07:01:45.9200049Z,Matched data: 0 bytes,,0
+	2026-07-07T07:01:45.9295559Z,File list size: 0,,0
+	2026-07-07T07:01:45.9382218Z,File list generation time: 0.001 seconds,,0
+	2026-07-07T07:01:45.9475614Z,File list transfer time: 0.000 seconds,,0
+	2026-07-07T07:01:45.9560538Z,Total bytes sent: 149,,0
+	2026-07-07T07:01:45.9665045Z,Total bytes received: 19,,0
+	2026-07-07T07:01:45.9754338Z,,,0
+	2026-07-07T07:01:45.9864393Z,sent 149 bytes  received 19 bytes  336.00 bytes/sec,,0
+	2026-07-07T07:01:45.9995622Z,total size is 5.03K  speedup is 29.95,,0
+	2026-07-07T07:01:46.0101578Z,Attempt 1: Rsync for filelist /tmp//splits/split.aa completed with exit code 23,,0
+	2026-07-07T07:01:46.0200697Z,,,0
+	2026-07-07T07:01:46.0343028Z,Number of files: 2 (reg: 2),,0
+	2026-07-07T07:01:46.0441932Z,Number of created files: 0,,0
+	2026-07-07T07:01:46.0543808Z,Number of deleted files: 0,,0
+	2026-07-07T07:01:46.0635807Z,Number of regular files transferred: 0,,0
+	2026-07-07T07:01:46.0761587Z,Total file size: 31.32K bytes,,0
+	2026-07-07T07:01:46.0865501Z,Total transferred file size: 0 bytes,,0
+	2026-07-07T07:01:46.0951335Z,Literal data: 0 bytes,,0
+	2026-07-07T07:01:46.1041721Z,Matched data: 0 bytes,,0
+	2026-07-07T07:01:46.1153823Z,File list size: 0,,0
+	2026-07-07T07:01:46.1245177Z,File list generation time: 0.001 seconds,,0
+	2026-07-07T07:01:46.1340413Z,File list transfer time: 0.000 seconds,,0
+	2026-07-07T07:01:46.1439685Z,Total bytes sent: 149,,0
+	2026-07-07T07:01:46.1630751Z,Total bytes received: 19,,0
+	2026-07-07T07:01:46.1754813Z,,,0
+	2026-07-07T07:01:46.1867001Z,sent 149 bytes  received 19 bytes  336.00 bytes/sec,,0
+	2026-07-07T07:01:46.1998219Z,total size is 31.32K  speedup is 186.42,,0
+	2026-07-07T07:01:46.2114196Z,Attempt 2: Rsync for filelist /tmp//splits/split.ab completed with exit code 23,,0
+	2026-07-07T07:01:46.2216141Z,,,0
+	2026-07-07T07:01:46.2330432Z,Number of files: 2 (reg: 2),,0
+	2026-07-07T07:01:46.2486680Z,Number of created files: 0,,0
+	2026-07-07T07:01:46.2570416Z,Number of deleted files: 0,,0
+	2026-07-07T07:01:46.2651818Z,Number of regular files transferred: 0,,0
+	2026-07-07T07:01:46.2761386Z,Total file size: 2.28K bytes,,0
+	2026-07-07T07:01:46.2854808Z,Total transferred file size: 0 bytes,,0
+	2026-07-07T07:01:46.2946562Z,Literal data: 0 bytes,,0
+	2026-07-07T07:01:46.3045187Z,Matched data: 0 bytes,,0
+	2026-07-07T07:01:46.3128645Z,File list size: 0,,0
+	2026-07-07T07:01:46.3208028Z,File list generation time: 0.001 seconds,,0
+	2026-07-07T07:01:46.3289971Z,File list transfer time: 0.000 seconds,,0
+	2026-07-07T07:01:46.3376231Z,Total bytes sent: 145,,0
+	2026-07-07T07:01:46.3457535Z,Total bytes received: 19,,0
+	2026-07-07T07:01:46.3540125Z,,,0
+	2026-07-07T07:01:46.3648702Z,sent 145 bytes  received 19 bytes  328.00 bytes/sec,,0
+	2026-07-07T07:01:46.3737046Z,total size is 2.28K  speedup is 13.91,,0
+	2026-07-07T07:01:46.3829004Z,Attempt 2: Rsync for filelist /tmp//splits/split.ac completed with exit code 23,,0
+	2026-07-07T07:01:46.3915786Z,,,0
+	2026-07-07T07:01:46.4022168Z,Number of files: 2 (reg: 2),,0
+	2026-07-07T07:01:46.4110431Z,Number of created files: 0,,0
+	2026-07-07T07:01:46.4203439Z,Number of deleted files: 0,,0
+	2026-07-07T07:01:46.4281802Z,Number of regular files transferred: 0,,0
+	2026-07-07T07:01:46.4401106Z,Total file size: 21.56K bytes,,0
+	2026-07-07T07:01:46.4488969Z,Total transferred file size: 0 bytes,,0
+	2026-07-07T07:01:46.4569250Z,Literal data: 0 bytes,,0
+	2026-07-07T07:01:46.4657619Z,Matched data: 0 bytes,,0
+	2026-07-07T07:01:46.4737433Z,File list size: 0,,0
+	2026-07-07T07:01:46.4813086Z,File list generation time: 0.001 seconds,,0
+	2026-07-07T07:01:46.4894929Z,File list transfer time: 0.000 seconds,,0
+	2026-07-07T07:01:46.4990864Z,Total bytes sent: 138,,0
+	2026-07-07T07:01:46.5077645Z,Total bytes received: 12,,0
+	2026-07-07T07:01:46.5157211Z,,,0
+	2026-07-07T07:01:46.5244252Z,sent 138 bytes  received 12 bytes  300.00 bytes/sec,,0
+	2026-07-07T07:01:46.5351380Z,total size is 21.56K  speedup is 143.76,,0
+	2026-07-07T07:01:46.5446840Z,Attempt 2: Rsync for filelist /tmp//splits/split.ad completed with exit code 23,,0
+	2026-07-07T07:01:46.5541043Z,,,0
+	2026-07-07T07:01:46.5638859Z,Number of files: 2 (reg: 2),,0
+	2026-07-07T07:01:46.5737687Z,Number of created files: 0,,0
+	2026-07-07T07:01:46.5832315Z,Number of deleted files: 0,,0
+	2026-07-07T07:01:46.5922035Z,Number of regular files transferred: 0,,0
+	2026-07-07T07:01:46.5998956Z,Total file size: 5.03K bytes,,0
+	2026-07-07T07:01:46.6076502Z,Total transferred file size: 0 bytes,,0
+	2026-07-07T07:01:46.6155803Z,Literal data: 0 bytes,,0
+	2026-07-07T07:01:46.6253938Z,Matched data: 0 bytes,,0
+	2026-07-07T07:01:46.6333910Z,File list size: 0,,0
+	2026-07-07T07:01:46.6414627Z,File list generation time: 0.004 seconds,,0
+	2026-07-07T07:01:46.6494434Z,File list transfer time: 0.000 seconds,,0
+	2026-07-07T07:01:46.6595576Z,Total bytes sent: 153,,0
+	2026-07-07T07:01:46.6687422Z,Total bytes received: 19,,0
+	2026-07-07T07:01:46.6787361Z,,,0
+	2026-07-07T07:01:46.6892407Z,sent 153 bytes  received 19 bytes  344.00 bytes/sec,,0
+	2026-07-07T07:01:46.6977427Z,total size is 5.03K  speedup is 29.26,,0
+	2026-07-07T07:01:46.7076018Z,Attempt 2: Rsync for filelist /tmp//splits/split.aa completed with exit code 23,,0
+	2026-07-07T07:01:46.7160836Z,An error has occurred during web site deployment.,,0
+	2026-07-07T07:01:46.7240506Z,Rsync failed in 1 seconds,,0
+	2026-07-07T07:01:46.7459380Z,rsync: [generator] recv_generator: failed to stat "/home/site/wwwroot/services\apimService.js": Invalid argument (22)\nrsync: [generator] recv_generator: failed to stat "/home/site/wwwroot/routes\employee.js": Invalid argument (22)\nrsync: [generator] recv_generator: failed to stat "/home/site/wwwroot/public\style.css": Invalid argument (22)\nrsync: [generator] recv_generator: failed to stat "/home/site/wwwroot/views\index.ejs": Invalid argument (22)\nrsync: [generator] recv_generator: failed to stat "/home/site/wwwroot/controllers\employeeController.js": Invalid argument (22)\nrsync error: some files/attrs were not transferred (see previous errors) (code 23) at main.c(1338) [sender=3.2.7]\nrsync error: some files/attrs were not transferred (see previous errors) (code 23) at main.c(1338) [sender=3.2.7]\nrsync error: some files/attrs were not transferred (see previous errors) (code 23) at main.c(1338) [sender=3.2.7]\nrsync error: some files/attrs were not transferred (see previous errors) (code 23) at main.c(1338) [sender=3.2.7]\nrsync: [generator] recv_generator: failed to stat "/home/site/wwwroot/routes\employee.js": Invalid argument (22)\nrsync: [generator] recv_generator: failed to stat "/home/site/wwwroot/services\apimService.js": Invalid argument (22)\nrsync: [generator] recv_generator: failed to stat "/home/site/wwwroot/public\style.css": Invalid argument (22)\nrsync: [generator] recv_generator: failed to stat "/home/site/wwwroot/views\index.ejs": Invalid argument (22)\nrsync: [generator] recv_generator: failed to stat "/home/site/wwwroot/controllers\employeeController.js": Invalid argument (22)\nrsync error: some files/attrs were not transferred (see previous errors) (code 23) at main.c(1338) [sender=3.2.7]\nrsync error: some files/attrs were not transferred (see previous errors) (code 23) at main.c(1338) [sender=3.2.7]\nrsync error: some files/attrs were not transferred (see previous errors) (code 23) at main.c(1338) [sender=3.2.7]\nrsync error: some files/attrs were not transferred (see previous errors) (code 23) at main.c(1338) [sender=3.2.7]\n/opt/Kudu/Scripts/starter.sh /opt/Kudu/Scripts/parallel_rsync.sh /tmp/zipdeploy/extracted /home/site/wwwroot 8 /tmp/ False True  ,,2
+2026-07-07T07:01:47.2319822Z,Deployment Failed. deployer = Push-Deployer deploymentPath = ZipDeploy. Extract zip.,2f146603-1170-4617-863e-6e771ab59592,0

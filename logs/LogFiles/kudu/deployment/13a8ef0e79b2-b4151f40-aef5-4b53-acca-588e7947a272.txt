@@ -1,0 +1,111 @@
+2026-07-06T13:33:41  Fetching changes.
+2026-07-06T13:33:41    Starting  LocalZipHandler
+2026-07-06T13:33:41    Cleaning up temp folders from previous zip deployments and extracting pushed zip file /tmp/zipdeploy/2df0f0e3-2560-40e9-b996-35aac325b008.zip (0.02 MB) to /tmp/zipdeploy/extracted
+2026-07-06T13:33:44  Updating submodules.
+2026-07-06T13:33:44  Preparing deployment for commit id '6cca8b7c-0'.
+2026-07-06T13:33:44  PreDeployment: context.CleanOutputPath False
+2026-07-06T13:33:45  PreDeployment: context.OutputPath /home/site/wwwroot
+2026-07-06T13:33:45  Repository path is /tmp/zipdeploy/extracted
+2026-07-06T13:33:45  Running oryx build...
+2026-07-06T13:33:45    Command: oryx build /tmp/zipdeploy/extracted -o /home/site/wwwroot --platform nodejs --platform-version 24 -p virtualenv_name= --log-file /tmp/build-debug.log  -i /tmp/8dedb63339833e4 -p compress_node_modules=tar-gz | tee /tmp/oryx-build.log
+2026-07-06T13:33:46    Operation performed by Microsoft Oryx, https://github.com/Microsoft/Oryx
+2026-07-06T13:33:46    You can report issues at https://github.com/Microsoft/Oryx/issues
+2026-07-06T13:33:46    
+2026-07-06T13:33:46    Oryx Version: 0.2.20260513.1+5c94136d0d5c06204a00d688dc7aea902452e52c, Commit: 5c94136d0d5c06204a00d688dc7aea902452e52c, ReleaseTagName: 20260513.1
+2026-07-06T13:33:46    
+2026-07-06T13:33:46    Build Operation ID: 7d0baca8e1cca7e2
+2026-07-06T13:33:46    Repository Commit : 6cca8b7c-0d1d-4c44-820c-e1cc71bebe02
+2026-07-06T13:33:46    OS Type           : noble
+2026-07-06T13:33:46    Image Type        : githubactions
+2026-07-06T13:33:46    
+2026-07-06T13:33:46    Primary SDK Storage URL: https://oryx-cdn.microsoft.io
+2026-07-06T13:33:46    Backup SDK Storage URL: 
+2026-07-06T13:33:46    ACR SDK Registry URL: (not set)
+2026-07-06T13:33:46    SDK provider status:
+2026-07-06T13:33:46      External ACR SDK provider: Enabled
+2026-07-06T13:33:46      External SDK provider: Enabled
+2026-07-06T13:33:46      Direct ACR SDK provider: Disabled
+2026-07-06T13:33:46      Blob SDK provider: Enabled
+2026-07-06T13:33:46    External ACR SDK provider is enabled. Only using user-specified platform: nodejs
+2026-07-06T13:33:46    Detecting platforms...
+2026-07-06T13:33:46    External ACR provider resolved version '24.15.0' for nodejs.
+2026-07-06T13:33:46    Version resolved using external ACR SDK provider.
+2026-07-06T13:33:46    Detected following platforms:
+2026-07-06T13:33:46      nodejs: 24.15.0
+2026-07-06T13:33:47    Requesting SDK from ACR via external provider: nodejs 24.15.0 (noble)
+2026-07-06T13:33:47    Successfully pulled SDK from ACR via external provider: nodejs 24.15.0
+2026-07-06T13:33:48    SDK for 'nodejs' version '24.15.0' fetched via external ACR provider.
+2026-07-06T13:33:48    Version '24.15.0' of platform 'nodejs' is not installed. Generating script to install it...
+2026-07-06T13:33:48    Detected the following frameworks: Express
+2026-07-06T13:33:48    
+2026-07-06T13:33:48    Using intermediate directory '/tmp/8dedb63339833e4'.
+2026-07-06T13:33:48    
+2026-07-06T13:33:48    Copying files to the intermediate directory...
+2026-07-06T13:33:48    Copying files to intermediate directory done in 0 sec(s).
+2026-07-06T13:33:48    
+2026-07-06T13:33:48    Source directory     : /tmp/8dedb63339833e4
+2026-07-06T13:33:48    Destination directory: /home/site/wwwroot
+2026-07-06T13:33:48    
+2026-07-06T13:33:48    Installing platform...
+2026-07-06T13:33:48    
+2026-07-06T13:33:48    Downloading and extracting 'nodejs' version '24.15.0' to '/tmp/oryx/platforms/nodejs/24.15.0'...
+2026-07-06T13:33:48    Detected image debian flavor: noble.
+2026-07-06T13:33:48    SDK binary download was skipped. Looking for cached tarball...
+2026-07-06T13:33:48    Found tarball at /var/OryxAcrSdks/nodejs/nodejs-noble-24.15.0.tar.gz
+2026-07-06T13:33:52    Successfully extracted nodejs version 24.15.0 from cached tarball.
+2026-07-06T13:33:52    
+2026-07-06T13:33:52    Platform installation done in 4 sec(s).
+2026-07-06T13:33:53    Running build script snippets...
+2026-07-06T13:33:53    Removing existing manifest file
+2026-07-06T13:33:53    Creating directory for command manifest file if it does not exist
+2026-07-06T13:33:53    Creating a manifest file...
+2026-07-06T13:33:53    Node Build Command Manifest file created.
+2026-07-06T13:33:53    
+2026-07-06T13:33:53    Using Node version:
+2026-07-06T13:33:53    v24.15.0
+2026-07-06T13:33:53    
+2026-07-06T13:33:53    Using Npm version:
+2026-07-06T13:33:54    11.12.1
+2026-07-06T13:33:54    
+2026-07-06T13:33:54    Running 'npm install'...
+2026-07-06T13:33:54    
+2026-07-06T13:33:57    
+2026-07-06T13:33:57    added 77 packages, and audited 78 packages in 2s
+2026-07-06T13:33:57    
+2026-07-06T13:33:57    16 packages are looking for funding
+2026-07-06T13:33:57      run `npm fund` for details
+2026-07-06T13:33:57    
+2026-07-06T13:33:57    found 0 vulnerabilities
+2026-07-06T13:33:57    
+2026-07-06T13:33:57    Zipping existing node_modules folder...
+2026-07-06T13:33:57    Done in 0 sec(s).
+2026-07-06T13:33:57    Build script snippets done in 4 sec(s).
+2026-07-06T13:33:58    Preparing output...
+2026-07-06T13:33:58    Using standard output preparation...
+2026-07-06T13:33:58    rsync: [generator] recv_generator: failed to stat "/home/site/wwwroot/controllers\employeeController.js": Invalid argument (22)
+2026-07-06T13:33:58    
+2026-07-06T13:33:58    rsync: [generator] recv_generator: failed to stat "/home/site/wwwroot/public\style.css": Invalid argument (22)
+2026-07-06T13:33:58    Copying files to destination directory '/home/site/wwwroot'...
+2026-07-06T13:33:58    rsync: [generator] recv_generator: failed to stat "/home/site/wwwroot/routes\employee.js": Invalid argument (22)
+2026-07-06T13:33:58    rsync: [generator] recv_generator: failed to stat "/home/site/wwwroot/services\apimService.js": Invalid argument (22)
+2026-07-06T13:33:58    rsync: [generator] recv_generator: failed to stat "/home/site/wwwroot/views\index.ejs": Invalid argument (22)
+2026-07-06T13:33:58    rsync error: some files/attrs were not transferred (see previous errors) (code 23) at main.c(1338) [sender=3.2.7]
+2026-07-06T13:34:00    rsync: [generator] recv_generator: failed to stat "/home/site/wwwroot/controllers\employeeController.js": Invalid argument (22)
+rsync: [generator] recv_generator: failed to stat "/home/site/wwwroot/public\style.css": Invalid argument (22)
+rsync: [generator] recv_generator: failed to stat "/home/site/wwwroot/routes\employee.js": Invalid argument (22)
+rsync: [generator] recv_generator: failed to stat "/home/site/wwwroot/services\apimService.js": Invalid argument (22)
+rsync: [generator] recv_generator: failed to stat "/home/site/wwwroot/views\index.ejs": Invalid argument (22)
+rsync error: some files/attrs were not transferred (see previous errors) (code 23) at main.c(1338) [sender=3.2.7]
+/bin/bash -c "oryx build /tmp/zipdeploy/extracted -o /home/site/wwwroot --platform nodejs --platform-version 24 -p virtualenv_name= --log-file /tmp/build-debug.log  -i /tmp/8dedb63339833e4 -p compress_node_modules=tar-gz | tee /tmp/oryx-build.log ; exit $PIPESTATUS "
+2026-07-06T13:34:00  
+2026-07-06T13:34:00  
+2026-07-06T13:34:00  Generating summary of Oryx build
+2026-07-06T13:34:00  Parsing the build logs
+2026-07-06T13:34:00  Found 0 issue(s)
+2026-07-06T13:34:00  
+2026-07-06T13:34:00  Build Summary :
+2026-07-06T13:34:01  ===============
+2026-07-06T13:34:01  Errors (0)
+2026-07-06T13:34:01  Warnings (0)
+2026-07-06T13:34:01  
+2026-07-06T13:34:02  Deployment Failed. deployer = OneDeploy deploymentPath = OneDeploy

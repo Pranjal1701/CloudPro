@@ -1,0 +1,17 @@
+2026-07-03T20:56:04.5060624Z [2026-07-03T20:56:04.504Z] GET /
+2026-07-03T20:56:04.6059720Z [2026-07-03T20:56:04.605Z] POST /update
+2026-07-03T20:56:04.6070710Z [ServiceBus] Sending message: {"Operation":"Update","EmployeeId":2,"Name":"Pra","Department":"ddd","Designation":"sss","Salary":123}
+2026-07-03T20:56:04.6298276Z [2026-07-03T20:56:04.629Z] GET /
+2026-07-03T20:56:04.7120816Z [ServiceBus] Message sent successfully to queue: employee-queue
+2026-07-03T21:12:43.9600068Z [2026-07-03T21:12:43.952Z] POST /update
+2026-07-03T21:12:43.9600594Z [ServiceBus] Sending message: {"Operation":"Update","EmployeeId":2,"Name":"duih","Department":"iodj","Designation":"dnjo","Salary":22}
+2026-07-03T21:12:44.2030359Z [ServiceBus] Message sent successfully to queue: employee-queue
+2026-07-03T21:19:38.3887202Z [2026-07-03T21:19:38.388Z] POST /update
+2026-07-03T21:19:38.3895257Z [ServiceBus] Sending message: {"Operation":"Update","EmployeeId":2,"Name":"Pnd","Department":"dkim","Designation":"jnkd","Salary":100}
+2026-07-03T21:19:38.5110873Z [ServiceBus] Message sent successfully to queue: employee-queue
+2026-07-03T21:22:09.4037833Z [2026-07-03T21:22:09.330Z] POST /update
+2026-07-03T21:22:09.4038099Z [ServiceBus] Sending message: {"Operation":"Update","EmployeeId":2,"Name":"huiuhiui","Department":"j","Designation":"nj","Salary":9}
+2026-07-03T21:22:10.2169941Z [ServiceBus] Message sent successfully to queue: employee-queue
+2026-07-03T21:24:42.2639372Z [2026-07-03T21:24:42.255Z] POST /delete
+2026-07-03T21:24:42.2862916Z [ServiceBus] Sending message: {"Operation":"Delete","EmployeeId":2}
+2026-07-03T21:24:42.4973474Z [ServiceBus] Message sent successfully to queue: employee-queue

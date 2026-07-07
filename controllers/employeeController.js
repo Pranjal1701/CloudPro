@@ -25,7 +25,6 @@ exports.createEmployee = async (req, res) => {
         }
 
         const employeeMessage = {
-            Operation: 'Create',
             EmployeeId: Number(employeeId),
             Name: name.trim(),
             Department: department.trim(),
@@ -33,7 +32,7 @@ exports.createEmployee = async (req, res) => {
             Salary: salary ? Number(salary) : 0
         };
 
-        await apimService.sendMessage(employeeMessage);
+        await apimService.createEmployee(employeeMessage);
 
         res.render('index', {
             message: `Create operation for Employee ${employeeId} sent successfully!`,
@@ -67,7 +66,6 @@ exports.updateEmployee = async (req, res) => {
         }
 
         const employeeMessage = {
-            Operation: 'Update',
             EmployeeId: Number(employeeId),
             Name: name.trim(),
             Department: department.trim(),
@@ -75,7 +73,7 @@ exports.updateEmployee = async (req, res) => {
             Salary: salary ? Number(salary) : 0
         };
 
-        await apimService.sendMessage(employeeMessage);
+        await apimService.updateEmployee(employeeId, employeeMessage);
 
         res.render('index', {
             message: `Update operation for Employee ${employeeId} sent successfully!`,
@@ -102,12 +100,7 @@ exports.deleteEmployee = async (req, res) => {
             });
         }
 
-        const employeeMessage = {
-            Operation: 'Delete',
-            EmployeeId: Number(employeeId)
-        };
-
-        await apimService.sendMessage(employeeMessage);
+        await apimService.deleteEmployee(employeeId);
 
         res.render('index', {
             message: `Delete operation for Employee ${employeeId} sent successfully!`,

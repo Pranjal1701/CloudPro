@@ -1,0 +1,15 @@
+<step title="Incoming Request" date="2026-07-03T13:09:09.215" instance="6c578d" url="/api/zipdeploy?isAsync=true" method="POST" type="request" pid="851,1,6" Accept="*/*" Host="employee-portal-pranjal-cvfuhfepfph2g7fa.scm.centralindia-01.azurewebsites.net" User-Agent="AZURECLI/2.87.0 (MSI)" Accept-Encoding="gzip, deflate" Authorization="Bea..." Cache-Control="no-cache" Content-Type="application/octet-stream" Content-Length="25984" x-ms-client-request-id="5c67a469-76e0-11f1-9c1c-a0595095162b" x-ms-artifact-checksum="aaba0e5ad7608f2444d4cea04f3929e3efc01c496c1a41c134cb01fcd3e86557" X-ARR-LOG-ID="5c67a469-76e0-11f1-9c1c-a0595095162b" CLIENT-IP="157.119.83.138:63710" X-SITE-DEPLOYMENT-ID="employee-portal-pranjal" WAS-DEFAULT-HOSTNAME="employee-portal-pranjal-cvfuhfepfph2g7fa.scm.centralindia-01.azurewebsites.net" X-Forwarded-Proto="https" X-AppService-Proto="https" X-Forwarded-TlsVersion="1.3" X-WAWS-Unencoded-URL="/api/zipdeploy?isAsync=true" X-Client-IP="157.119.83.138" X-Client-Port="63710" >
+  <step title="ZipPushDeploy" date="2026-07-03T13:09:09.303" >
+    <step title="ZipDeploy. Extract zip." date="2026-07-03T13:09:09.317" /><!-- duration: 15ms -->
+    <step title="Starting PushDeployAsync" date="2026-07-03T13:09:09.341" /><!-- duration: 6ms -->
+    <step title="Writing artifact to /tmp/zipdeploy/0572c28c-f378-4054-b3bf-6da860b5b449.zip" date="2026-07-03T13:09:09.396" >
+      <step title="Writing multipart request body to /tmp/zipdeploy/0572c28c-f378-4054-b3bf-6da860b5b449.zip" date="2026-07-03T13:09:09.403" /><!-- duration: 10ms -->
+      <step title="Writing zip file to /tmp/zipdeploy/0572c28c-f378-4054-b3bf-6da860b5b449.zip" date="2026-07-03T13:09:09.419" /><!-- duration: 14ms -->
+    </step><!-- duration: 63ms -->
+    <step title="Start deployment in the background" date="2026-07-03T13:09:09.486" >
+      <step title="Acquiring Deployment Lock" date="2026-07-03T13:09:09.511" /><!-- duration: 10ms -->
+      <step title="Acquired Deployment Lock" date="2026-07-03T13:09:09.607" /><!-- duration: 8ms -->
+    </step><!-- duration: 227ms -->
+  </step><!-- duration: 426ms -->
+  <step title="Outgoing response" date="2026-07-03T13:09:09.744" type="response" statusCode="202" statusText="Accepted" /><!-- duration: 5ms -->
+</step><!-- duration: 540ms -->

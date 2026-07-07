@@ -1,0 +1,46 @@
+2026-07-06T06:50:33.2839310Z State: Starting, Action: EstablishingSiteNetworks, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: , DetailsLevel: INFO
+2026-07-06T06:50:35.1167946Z State: Starting, Action: StartingSiteContainers, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: , DetailsLevel: INFO
+2026-07-06T06:50:35.1257293Z Container start method called.
+2026-07-06T06:50:35.1358331Z State: Starting, Action: PullingImage, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Pulling image 10.1.0.5:13209/appsvc/node:24-lts_20260504.4.tuxprod for employee-portal-pranjal., DetailsLevel: INFO
+2026-07-06T06:50:35.1361099Z Establishing network.
+2026-07-06T06:50:35.1365157Z Pulling image: appsvc/node:24-lts_20260504.4.tuxprod.
+2026-07-06T06:51:24.4900415Z Image appsvc/node:24-lts_20260504.4.tuxprod is pulled from registry 10.1.0.5:13209
+2026-07-06T06:51:24.5312513Z Container is starting.
+2026-07-06T06:51:24.5321148Z State: Starting, Action: MountingVolumes, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Mounting volumes for employee-portal-pranjal., DetailsLevel: INFO
+2026-07-06T06:51:24.5324527Z Establishing user namespace if not established already.
+2026-07-06T06:51:24.5329221Z Establishing network if not established already.
+2026-07-06T06:51:24.5330925Z Mounting volumes.
+2026-07-06T06:51:24.5365266Z Nested mountpoint 
+2026-07-06T06:51:24.5560214Z Nested mountpoint volatile/logs
+2026-07-06T06:51:24.5647905Z Nested mountpoint 
+2026-07-06T06:51:24.5935076Z Nested mountpoint 
+2026-07-06T06:51:24.5950618Z Nested mountpoint 
+2026-07-06T06:51:24.6008128Z Nested mountpoint 
+2026-07-06T06:51:24.7790023Z State: Starting, Action: CreatingContainer, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Finished pulling container image and mounting volumes for employee-portal-pranjal. Allocatinng the rest of the container resources to finish container creation., DetailsLevel: INFO
+2026-07-06T06:51:24.7795900Z Creating container.
+2026-07-06T06:51:24.7805840Z Creating pipes for streaming container io.
+2026-07-06T06:51:24.7812698Z Creating stdout named pipe at /podr/container/pipe/835a0e79ade0_employee-portal-pranjal/stdout_394140fb5ce845cdb510b3c61f5f6e6a.
+2026-07-06T06:51:24.7823375Z Successfully created stdout named pipe at: /podr/container/pipe/835a0e79ade0_employee-portal-pranjal/stdout_394140fb5ce845cdb510b3c61f5f6e6a.
+2026-07-06T06:51:24.7904338Z Opening named pipe /podr/container/pipe/835a0e79ade0_employee-portal-pranjal/stdout_394140fb5ce845cdb510b3c61f5f6e6a for reading in non-blocking mode.
+2026-07-06T06:51:24.7907042Z Successfully opened named pipe: /podr/container/pipe/835a0e79ade0_employee-portal-pranjal/stdout_394140fb5ce845cdb510b3c61f5f6e6a.
+2026-07-06T06:51:24.7935017Z Successfully removed non-blocking flag from /podr/container/pipe/835a0e79ade0_employee-portal-pranjal/stdout_394140fb5ce845cdb510b3c61f5f6e6a.
+2026-07-06T06:51:24.7971812Z Creating stderr named pipe at /podr/container/pipe/835a0e79ade0_employee-portal-pranjal/stderr_4fc279c9408b436c886512dea185a2e8.
+2026-07-06T06:51:24.7987222Z Successfully created stderr named pipe at: /podr/container/pipe/835a0e79ade0_employee-portal-pranjal/stderr_4fc279c9408b436c886512dea185a2e8.
+2026-07-06T06:51:24.7995702Z Opening named pipe /podr/container/pipe/835a0e79ade0_employee-portal-pranjal/stderr_4fc279c9408b436c886512dea185a2e8 for reading in non-blocking mode.
+2026-07-06T06:51:24.7998567Z Successfully opened named pipe: /podr/container/pipe/835a0e79ade0_employee-portal-pranjal/stderr_4fc279c9408b436c886512dea185a2e8.
+2026-07-06T06:51:24.7999952Z Successfully removed non-blocking flag from /podr/container/pipe/835a0e79ade0_employee-portal-pranjal/stderr_4fc279c9408b436c886512dea185a2e8.
+2026-07-06T06:51:24.8035789Z Creating container with image: appsvc/node:24-lts_20260504.4.tuxprod from registry: 10.1.0.5:13209 and fully qualified image name: 10.1.0.5:13209/appsvc/node:24-lts_20260504.4.tuxprod
+2026-07-06T06:51:25.9824662Z Starting container: 835a0e79ade0_employee-portal-pranjal.
+2026-07-06T06:51:26.1084923Z Starting watchers and probes.
+2026-07-06T06:51:26.1451081Z Starting metrics collection.
+2026-07-06T06:51:26.1552947Z Container is running.
+2026-07-06T06:51:26.1554793Z State: Starting, Action: CreatingContainer, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Container employee-portal-pranjal successfully created and is running., DetailsLevel: INFO
+2026-07-06T06:51:26.2816614Z Container start method finished after 51155 ms.
+2026-07-06T06:51:26.2856546Z State: Starting, Action: InitiatingSiteWarmUpProbe, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Container employee-portal-pranjal successfully created and is running., DetailsLevel: INFO
+2026-07-06T06:51:26.3082529Z State: Starting, Action: WaitingForSiteWarmUpProbeSuccess, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Pinging warmup path to ensure container is ready to receive requests., DetailsLevel: INFO
+2026-07-06T06:51:48.5727825Z Site startup probe succeeded after 22.1924322 seconds.
+2026-07-06T06:51:49.0263575Z State: Starting, Action: WarmUpProbeSucceeded, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Site startup probe succeeded after 22.1924322 seconds., DetailsLevel: INFO
+2026-07-06T06:51:49.6803668Z Site is running with deployment version: 4415485b-210a-4ebf-9bab-c097b7cde49b
+2026-07-06T06:51:49.6815634Z Site started.
+2026-07-06T06:51:49.6817806Z State: Started, Action: None, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Site started at 07/06/2026 06:51:49 (UTC), DetailsLevel: INFO
+2026-07-06T06:51:49.9654131Z Site is running with patch version NODE-24.15.0

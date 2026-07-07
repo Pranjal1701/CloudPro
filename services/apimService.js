@@ -8,40 +8,61 @@ class ApimService {
         }
     }
 
-    async sendMessage(employeeMessage) {
-        const messageBody = JSON.stringify(employeeMessage);
-        console.log(`[APIM] Preparing to send message: ${messageBody}`);
-
-        // If APIM is not configured, log and return success for local dev
+    async _sendRequest(endpointSuffix, method, data = null) {
         if (!this.baseUrl || this.baseUrl === 'https://<apim-name>.azure-api.net') {
-            console.log('[APIM] No valid APIM_BASE_URL configured — message logged locally.');
-            return { success: true, local: true };
+            console.log(`[APIM] Local Mock: ${method} ${endpointSuffix} ->`, data);
+            return { success: true, local: true, mockData: data };
+        }
+
+        const endpoint = `${this.baseUrl.replace(/\/$/, '')}${endpointSuffix}`;
+        const options = {
+            method: method,
+            headers: {
+                'Content-Type': 'application/json',
+                'Ocp-Apim-Subscription-Key': this.subscriptionKey || ''
+            }
+        };
+
+        if (data) {
+            options.body = JSON.stringify(data);
         }
 
         try {
-            // Remove trailing slash if present and append /employees
-            const endpoint = `${this.baseUrl.replace(/\/$/, '')}/employees`;
-            
-            const response = await fetch(endpoint, {
-                method: 'POST',
-                headers: {
-                    'Content-Type': 'application/json',
-                    'Ocp-Apim-Subscription-Key': this.subscriptionKey || ''
-                },
-                body: messageBody
-            });
-
+            const response = await fetch(endpoint, options);
             if (!response.ok) {
                 const errorText = await response.text();
                 throw new Error(`APIM responded with status ${response.status}: ${errorText}`);
             }
-
-            console.log(`[APIM] Message sent successfully to APIM endpoint: ${endpoint}`);
-            return { success: true };
+            
+            // Try to parse JSON response if there is one (useful for GET)
+            const text = await response.text();
+            let json = {};
+            if (text) {
+                try { json = JSON.parse(text); } catch(e) { /* ignore */ }
+            }
+            
+            console.log(`[APIM] ${method} sent successfully to ${endpoint}`);
+            return { success: true, data: json };
         } catch (error) {
-            console.error(`[APIM] Failed to send message: ${error.message}`);
+            console.error(`[APIM] Failed ${method} request to ${endpoint}: ${error.message}`);
             throw error;
         }
+    }
+
+    async createEmployee(employeeData) {
+        return this._sendRequest('/employees', 'POST', employeeData);
+    }
+
+    async updateEmployee(employeeId, employeeData) {
+        return this._sendRequest(`/employees/${employeeId}`, 'PUT', employeeData);
+    }
+
+    async deleteEmployee(employeeId) {
+        return this._sendRequest(`/employees/${employeeId}`, 'DELETE');
+    }
+    
+    async getEmployees() {
+        return this._sendRequest('/employees', 'GET');
     }
 }
 

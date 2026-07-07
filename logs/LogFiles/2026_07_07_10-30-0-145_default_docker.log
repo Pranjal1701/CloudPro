@@ -1,0 +1,450 @@
+2026-07-07T07:07:44.831183560Z    _____                               
+2026-07-07T07:07:44.832525868Z   /  _  \ __________ _________   ____  
+2026-07-07T07:07:44.832532247Z  /  /_\  \\___   /  |  \_  __ \_/ __ \ 
+2026-07-07T07:07:44.832536824Z /    |    \/    /|  |  /|  | \/\  ___/ 
+2026-07-07T07:07:44.832540960Z \____|__  /_____ \____/ |__|    \___  >
+2026-07-07T07:07:44.832545307Z         \/      \/                  \/ 
+2026-07-07T07:07:44.832549573Z A P P   S E R V I C E   O N   L I N U X
+2026-07-07T07:07:44.832553720Z 
+2026-07-07T07:07:44.832558076Z Documentation    : http://aka.ms/webapp-linux
+2026-07-07T07:07:44.832562042Z NodeJS quickstart: https://aka.ms/node-qs
+2026-07-07T07:07:44.832565888Z NodeJS Version   : v24.15.0
+2026-07-07T07:07:44.832569704Z Instance Name    : 10-30-0-145
+2026-07-07T07:07:44.832573640Z Instance Id      : 9bcf6cec3fed46c7090fdc3fa5c67430c7b41c781e86a0ecbf9de328b07e736c
+2026-07-07T07:07:44.832577496Z 
+2026-07-07T07:07:44.832581311Z Note: Any data outside '/home' is not persisted
+2026-07-07T07:07:45.914771478Z  * Starting OpenBSD Secure Shell server sshd
+2026-07-07T07:07:45.931571662Z    ...done.
+2026-07-07T07:07:45.944773841Z WEBSITES_INCLUDE_CLOUD_CERTS is not set to true.
+2026-07-07T07:07:45.968132491Z Updating certificates in /etc/ssl/certs...
+2026-07-07T07:07:51.443459638Z rehash: warning: skipping duplicate certificate in SSLcom-TLS-Root-2022-ECC.pem
+2026-07-07T07:07:51.443510274Z rehash: warning: skipping duplicate certificate in SSLcom-TLS-Root-2022-RSA.pem
+2026-07-07T07:07:51.583400700Z rehash: warning: skipping ca-certificates.crt,it does not contain exactly one certificate or CRL
+2026-07-07T07:07:51.600771420Z 4 added, 0 removed; done.
+2026-07-07T07:07:51.607486993Z Running hooks in /etc/ca-certificates/update.d...
+2026-07-07T07:07:51.611211212Z done.
+2026-07-07T07:07:51.625112678Z CA certificates copied and updated successfully.
+2026-07-07T07:07:51.717626389Z  * Starting periodic command scheduler cron
+2026-07-07T07:07:51.729682473Z    ...done.
+2026-07-07T07:07:51.849240010Z Could not find build manifest file at '/home/site/wwwroot/oryx-manifest.toml'
+2026-07-07T07:07:51.849291818Z Could not find operation ID in manifest. Generating an operation id...
+2026-07-07T07:07:51.849298708Z Build Operation ID: d5ec0ec8-fc27-435a-aed1-b60fbd776522
+2026-07-07T07:07:52.827158952Z Environment Variables for Application Insight's IPA Codeless Configuration exists..
+2026-07-07T07:07:53.271737116Z Writing output script to '/opt/startup/startup.sh'
+2026-07-07T07:07:53.423993508Z Running #!/bin/sh
+2026-07-07T07:07:53.424099438Z 
+2026-07-07T07:07:53.424107470Z # Enter the source directory to make sure the script runs where the user expects
+2026-07-07T07:07:53.424126549Z cd "/home/site/wwwroot"
+2026-07-07T07:07:53.424131016Z 
+2026-07-07T07:07:53.424135572Z export NODE_PATH=/usr/local/lib/node_modules:$NODE_PATH
+2026-07-07T07:07:53.424139829Z if [ -z "$PORT" ]; then
+2026-07-07T07:07:53.424144366Z 		export PORT=8080
+2026-07-07T07:07:53.424149133Z fi
+2026-07-07T07:07:53.424153439Z 
+2026-07-07T07:07:53.424157586Z npm start
+2026-07-07T07:07:53.876356594Z npm info using npm@10.9.2
+2026-07-07T07:07:53.876387812Z npm info using node@v24.15.0
+2026-07-07T07:07:55.041397032Z 
+2026-07-07T07:07:55.041482320Z > employee-management-portal@1.0.0 start
+2026-07-07T07:07:55.041491094Z > node app.js
+2026-07-07T07:07:55.041497844Z 
+2026-07-07T07:07:55.119061145Z node:internal/modules/cjs/loader:1479
+2026-07-07T07:07:55.119097250Z   throw err;
+2026-07-07T07:07:55.119104400Z   ^
+2026-07-07T07:07:55.119111000Z 
+2026-07-07T07:07:55.119116559Z Error: Cannot find module 'dotenv'
+2026-07-07T07:07:55.119120905Z Require stack:
+2026-07-07T07:07:55.119125302Z - /home/site/wwwroot/app.js
+2026-07-07T07:07:55.119129498Z     at Module._resolveFilename (node:internal/modules/cjs/loader:1476:15)
+2026-07-07T07:07:55.119134025Z     at wrapResolveFilename (node:internal/modules/cjs/loader:1049:27)
+2026-07-07T07:07:55.119138332Z     at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1073:10)
+2026-07-07T07:07:55.119142508Z     at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1094:12)
+2026-07-07T07:07:55.119146684Z     at Module._load (node:internal/modules/cjs/loader:1262:25)
+2026-07-07T07:07:55.119150830Z     at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+2026-07-07T07:07:55.119155027Z     at Module.require (node:internal/modules/cjs/loader:1576:12)
+2026-07-07T07:07:55.119162929Z     at require (node:internal/modules/helpers:153:16)
+2026-07-07T07:07:55.119169449Z     at Object.<anonymous> (/home/site/wwwroot/app.js:1:1)
+2026-07-07T07:07:55.119176179Z     at Module._compile (node:internal/modules/cjs/loader:1830:14) {
+2026-07-07T07:07:55.119182268Z   code: 'MODULE_NOT_FOUND',
+2026-07-07T07:07:55.119188688Z   requireStack: [ '/home/site/wwwroot/app.js' ]
+2026-07-07T07:07:55.119194717Z }
+2026-07-07T07:07:55.120701057Z 
+2026-07-07T07:07:55.120723200Z Node.js v24.15.0
+
+2026-07-07T07:08:10.132707994Z    _____                               
+2026-07-07T07:08:10.132747043Z   /  _  \ __________ _________   ____  
+2026-07-07T07:08:10.132752771Z  /  /_\  \\___   /  |  \_  __ \_/ __ \ 
+2026-07-07T07:08:10.132757789Z /    |    \/    /|  |  /|  | \/\  ___/ 
+2026-07-07T07:08:10.132765601Z \____|__  /_____ \____/ |__|    \___  >
+2026-07-07T07:08:10.132770718Z         \/      \/                  \/ 
+2026-07-07T07:08:10.132775395Z A P P   S E R V I C E   O N   L I N U X
+2026-07-07T07:08:10.132780293Z 
+2026-07-07T07:08:10.132784940Z Documentation    : http://aka.ms/webapp-linux
+2026-07-07T07:08:10.132790017Z NodeJS quickstart: https://aka.ms/node-qs
+2026-07-07T07:08:10.132794444Z NodeJS Version   : v24.15.0
+2026-07-07T07:08:10.132798420Z Instance Name    : 10-30-0-145
+2026-07-07T07:08:10.132801505Z Instance Id      : 9bcf6cec3fed46c7090fdc3fa5c67430c7b41c781e86a0ecbf9de328b07e736c
+2026-07-07T07:08:10.132804700Z 
+2026-07-07T07:08:10.132807734Z Note: Any data outside '/home' is not persisted
+2026-07-07T07:08:12.866028107Z  * Starting OpenBSD Secure Shell server sshd
+2026-07-07T07:08:12.866053145Z    ...done.
+2026-07-07T07:08:12.866059575Z WEBSITES_INCLUDE_CLOUD_CERTS is not set to true.
+2026-07-07T07:08:13.408964375Z Updating certificates in /etc/ssl/certs...
+2026-07-07T07:08:51.575555643Z rehash: warning: skipping duplicate certificate in SSLcom-TLS-Root-2022-ECC.pem
+2026-07-07T07:08:51.576267769Z rehash: warning: skipping duplicate certificate in SSLcom-TLS-Root-2022-RSA.pem
+2026-07-07T07:08:51.686011809Z rehash: warning: skipping ca-certificates.crt,it does not contain exactly one certificate or CRL
+2026-07-07T07:08:51.729308235Z 4 added, 0 removed; done.
+2026-07-07T07:08:51.730660667Z Running hooks in /etc/ca-certificates/update.d...
+2026-07-07T07:08:51.738046190Z done.
+2026-07-07T07:08:51.746160934Z CA certificates copied and updated successfully.
+2026-07-07T07:08:51.885915016Z  * Starting periodic command scheduler cron
+2026-07-07T07:08:51.895275496Z    ...done.
+2026-07-07T07:08:52.185909793Z Could not find build manifest file at '/home/site/wwwroot/oryx-manifest.toml'
+2026-07-07T07:08:52.197561534Z Could not find operation ID in manifest. Generating an operation id...
+2026-07-07T07:08:52.197601724Z Build Operation ID: ee888a19-054a-4797-80c4-d4f59306f2e9
+2026-07-07T07:08:53.003593787Z Environment Variables for Application Insight's IPA Codeless Configuration exists..
+2026-07-07T07:08:53.144806788Z Writing output script to '/opt/startup/startup.sh'
+2026-07-07T07:08:53.316779800Z Running #!/bin/sh
+2026-07-07T07:08:53.316812539Z 
+2026-07-07T07:08:53.316819049Z # Enter the source directory to make sure the script runs where the user expects
+2026-07-07T07:08:53.316875745Z cd "/home/site/wwwroot"
+2026-07-07T07:08:53.316880041Z 
+2026-07-07T07:08:53.316883676Z export NODE_PATH=/usr/local/lib/node_modules:$NODE_PATH
+2026-07-07T07:08:53.316887202Z if [ -z "$PORT" ]; then
+2026-07-07T07:08:53.316890937Z 		export PORT=8080
+2026-07-07T07:08:53.316894903Z fi
+2026-07-07T07:08:53.316898369Z 
+2026-07-07T07:08:53.316901814Z npm start
+2026-07-07T07:08:54.290016258Z npm info using npm@10.9.2
+2026-07-07T07:08:54.290039904Z npm info using node@v24.15.0
+2026-07-07T07:08:55.830471868Z 
+2026-07-07T07:08:55.830510997Z > employee-management-portal@1.0.0 start
+2026-07-07T07:08:55.830519049Z > node app.js
+2026-07-07T07:08:55.830525289Z 
+2026-07-07T07:08:56.030210799Z node:internal/modules/cjs/loader:1479
+2026-07-07T07:08:56.035742122Z   throw err;
+2026-07-07T07:08:56.035757785Z   ^
+2026-07-07T07:08:56.035785387Z 
+2026-07-07T07:08:56.035791426Z Error: Cannot find module 'dotenv'
+2026-07-07T07:08:56.035796814Z Require stack:
+2026-07-07T07:08:56.035802242Z - /home/site/wwwroot/app.js
+2026-07-07T07:08:56.035807891Z     at Module._resolveFilename (node:internal/modules/cjs/loader:1476:15)
+2026-07-07T07:08:56.035813690Z     at wrapResolveFilename (node:internal/modules/cjs/loader:1049:27)
+2026-07-07T07:08:56.035819118Z     at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1073:10)
+2026-07-07T07:08:56.035824797Z     at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1094:12)
+2026-07-07T07:08:56.035830335Z     at Module._load (node:internal/modules/cjs/loader:1262:25)
+2026-07-07T07:08:56.035835803Z     at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+2026-07-07T07:08:56.035841301Z     at Module.require (node:internal/modules/cjs/loader:1576:12)
+2026-07-07T07:08:56.035846750Z     at require (node:internal/modules/helpers:153:16)
+2026-07-07T07:08:56.035851907Z     at Object.<anonymous> (/home/site/wwwroot/app.js:1:1)
+2026-07-07T07:08:56.035857826Z     at Module._compile (node:internal/modules/cjs/loader:1830:14) {
+2026-07-07T07:08:56.035863014Z   code: 'MODULE_NOT_FOUND',
+2026-07-07T07:08:56.035867751Z   requireStack: [ '/home/site/wwwroot/app.js' ]
+2026-07-07T07:08:56.035872539Z }
+2026-07-07T07:08:56.035877166Z 
+2026-07-07T07:08:56.035881923Z Node.js v24.15.0
+2026-07-07T07:08:56.096127650Z npm http fetch GET 200 https://registry.npmjs.org/npm 263ms
+2026-07-07T07:08:56.117569139Z npm notice
+2026-07-07T07:08:56.117609360Z npm notice New major version of npm available! 10.9.2 -> 11.18.0
+2026-07-07T07:08:56.117617823Z npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.18.0
+2026-07-07T07:08:56.117645264Z npm notice To update run: npm install -g npm@11.18.0
+2026-07-07T07:08:56.117649400Z npm notice
+
+2026-07-07T07:09:11.209774240Z    _____                               
+2026-07-07T07:09:11.209819488Z   /  _  \ __________ _________   ____  
+2026-07-07T07:09:11.209824856Z  /  /_\  \\___   /  |  \_  __ \_/ __ \ 
+2026-07-07T07:09:11.209829243Z /    |    \/    /|  |  /|  | \/\  ___/ 
+2026-07-07T07:09:11.209833710Z \____|__  /_____ \____/ |__|    \___  >
+2026-07-07T07:09:11.209838186Z         \/      \/                  \/ 
+2026-07-07T07:09:11.209842343Z A P P   S E R V I C E   O N   L I N U X
+2026-07-07T07:09:11.209846339Z 
+2026-07-07T07:09:11.209850535Z Documentation    : http://aka.ms/webapp-linux
+2026-07-07T07:09:11.209854832Z NodeJS quickstart: https://aka.ms/node-qs
+2026-07-07T07:09:11.209858738Z NodeJS Version   : v24.15.0
+2026-07-07T07:09:11.209862663Z Instance Name    : 10-30-0-145
+2026-07-07T07:09:11.209866910Z Instance Id      : 9bcf6cec3fed46c7090fdc3fa5c67430c7b41c781e86a0ecbf9de328b07e736c
+2026-07-07T07:09:11.209871166Z 
+2026-07-07T07:09:11.209875132Z Note: Any data outside '/home' is not persisted
+2026-07-07T07:09:12.525915868Z  * Starting OpenBSD Secure Shell server sshd
+2026-07-07T07:09:12.581454562Z    ...done.
+2026-07-07T07:09:12.608087248Z WEBSITES_INCLUDE_CLOUD_CERTS is not set to true.
+2026-07-07T07:09:12.639432038Z Updating certificates in /etc/ssl/certs...
+2026-07-07T07:09:33.055557927Z rehash: warning: skipping duplicate certificate in SSLcom-TLS-Root-2022-ECC.pem
+2026-07-07T07:09:33.072254348Z rehash: warning: skipping duplicate certificate in SSLcom-TLS-Root-2022-RSA.pem
+2026-07-07T07:09:33.162152950Z rehash: warning: skipping ca-certificates.crt,it does not contain exactly one certificate or CRL
+2026-07-07T07:09:33.210937800Z 4 added, 0 removed; done.
+2026-07-07T07:09:33.211386968Z Running hooks in /etc/ca-certificates/update.d...
+2026-07-07T07:09:33.211399237Z done.
+2026-07-07T07:09:33.228505231Z CA certificates copied and updated successfully.
+2026-07-07T07:09:33.396219482Z  * Starting periodic command scheduler cron
+2026-07-07T07:09:33.410974093Z    ...done.
+2026-07-07T07:09:33.772597253Z Could not find build manifest file at '/home/site/wwwroot/oryx-manifest.toml'
+2026-07-07T07:09:33.772620258Z Could not find operation ID in manifest. Generating an operation id...
+2026-07-07T07:09:33.772626708Z Build Operation ID: 900ac507-5f8a-41fa-b38f-9076acbddf99
+2026-07-07T07:09:34.599902578Z Environment Variables for Application Insight's IPA Codeless Configuration exists..
+2026-07-07T07:09:34.749273226Z Writing output script to '/opt/startup/startup.sh'
+2026-07-07T07:09:35.227164816Z Running #!/bin/sh
+2026-07-07T07:09:35.227191686Z 
+2026-07-07T07:09:35.227198116Z # Enter the source directory to make sure the script runs where the user expects
+2026-07-07T07:09:35.227218216Z cd "/home/site/wwwroot"
+2026-07-07T07:09:35.227222833Z 
+2026-07-07T07:09:35.227226769Z export NODE_PATH=/usr/local/lib/node_modules:$NODE_PATH
+2026-07-07T07:09:35.227230795Z if [ -z "$PORT" ]; then
+2026-07-07T07:09:35.227234982Z 		export PORT=8080
+2026-07-07T07:09:35.227239378Z fi
+2026-07-07T07:09:35.227243414Z 
+2026-07-07T07:09:35.227247621Z npm start
+2026-07-07T07:09:38.138984866Z npm info using npm@10.9.2
+2026-07-07T07:09:38.139015091Z npm info using node@v24.15.0
+2026-07-07T07:09:39.803244507Z 
+2026-07-07T07:09:39.803271678Z > employee-management-portal@1.0.0 start
+2026-07-07T07:09:39.803279210Z > node app.js
+2026-07-07T07:09:39.803285309Z 
+2026-07-07T07:09:39.931545917Z node:internal/modules/cjs/loader:1479
+2026-07-07T07:09:39.931574240Z   throw err;
+2026-07-07T07:09:39.931581901Z   ^
+2026-07-07T07:09:39.931588140Z 
+2026-07-07T07:09:39.931593929Z Error: Cannot find module 'dotenv'
+2026-07-07T07:09:39.931599538Z Require stack:
+2026-07-07T07:09:39.931604706Z - /home/site/wwwroot/app.js
+2026-07-07T07:09:39.931609853Z     at Module._resolveFilename (node:internal/modules/cjs/loader:1476:15)
+2026-07-07T07:09:39.931615482Z     at wrapResolveFilename (node:internal/modules/cjs/loader:1049:27)
+2026-07-07T07:09:39.931621160Z     at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1073:10)
+2026-07-07T07:09:39.931626839Z     at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1094:12)
+2026-07-07T07:09:39.931632317Z     at Module._load (node:internal/modules/cjs/loader:1262:25)
+2026-07-07T07:09:39.931637585Z     at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+2026-07-07T07:09:39.931643174Z     at Module.require (node:internal/modules/cjs/loader:1576:12)
+2026-07-07T07:09:39.931649523Z     at require (node:internal/modules/helpers:153:16)
+2026-07-07T07:09:39.931655833Z     at Object.<anonymous> (/home/site/wwwroot/app.js:1:1)
+2026-07-07T07:09:39.931662983Z     at Module._compile (node:internal/modules/cjs/loader:1830:14) {
+2026-07-07T07:09:39.931669233Z   code: 'MODULE_NOT_FOUND',
+2026-07-07T07:09:39.931675222Z   requireStack: [ '/home/site/wwwroot/app.js' ]
+2026-07-07T07:09:39.931681461Z }
+2026-07-07T07:09:39.931687090Z 
+2026-07-07T07:09:39.931692298Z Node.js v24.15.0
+2026-07-07T07:09:40.007446786Z npm http fetch GET 200 https://registry.npmjs.org/npm 275ms
+2026-07-07T07:09:40.049472836Z npm notice
+2026-07-07T07:09:40.049497262Z npm notice New major version of npm available! 10.9.2 -> 11.18.0
+2026-07-07T07:09:40.049504994Z npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.18.0
+2026-07-07T07:09:40.049523242Z npm notice To update run: npm install -g npm@11.18.0
+2026-07-07T07:09:40.049528169Z npm notice
+
+2026-07-07T07:11:40.665150633Z    _____                               
+2026-07-07T07:11:40.665207028Z   /  _  \ __________ _________   ____  
+2026-07-07T07:11:40.665212767Z  /  /_\  \\___   /  |  \_  __ \_/ __ \ 
+2026-07-07T07:11:40.665217825Z /    |    \/    /|  |  /|  | \/\  ___/ 
+2026-07-07T07:11:40.665222532Z \____|__  /_____ \____/ |__|    \___  >
+2026-07-07T07:11:40.665227369Z         \/      \/                  \/ 
+2026-07-07T07:11:40.665232457Z A P P   S E R V I C E   O N   L I N U X
+2026-07-07T07:11:40.665236703Z 
+2026-07-07T07:11:40.665240890Z Documentation    : http://aka.ms/webapp-linux
+2026-07-07T07:11:40.665244004Z NodeJS quickstart: https://aka.ms/node-qs
+2026-07-07T07:11:40.665246949Z NodeJS Version   : v24.15.0
+2026-07-07T07:11:40.665249873Z Instance Name    : 10-30-0-145
+2026-07-07T07:11:40.665252787Z Instance Id      : 9bcf6cec3fed46c7090fdc3fa5c67430c7b41c781e86a0ecbf9de328b07e736c
+2026-07-07T07:11:40.665255882Z 
+2026-07-07T07:11:40.665258736Z Note: Any data outside '/home' is not persisted
+2026-07-07T07:11:42.318345351Z  * Starting OpenBSD Secure Shell server sshd
+2026-07-07T07:11:42.333279534Z    ...done.
+2026-07-07T07:11:42.340933720Z WEBSITES_INCLUDE_CLOUD_CERTS is not set to true.
+2026-07-07T07:11:42.373097119Z Updating certificates in /etc/ssl/certs...
+2026-07-07T07:11:51.109360309Z rehash: warning: skipping duplicate certificate in SSLcom-TLS-Root-2022-ECC.pem
+2026-07-07T07:11:51.110437004Z rehash: warning: skipping duplicate certificate in SSLcom-TLS-Root-2022-RSA.pem
+2026-07-07T07:11:51.292726429Z rehash: warning: skipping ca-certificates.crt,it does not contain exactly one certificate or CRL
+2026-07-07T07:11:51.345573025Z 4 added, 0 removed; done.
+2026-07-07T07:11:51.359578440Z Running hooks in /etc/ca-certificates/update.d...
+2026-07-07T07:11:51.364938850Z done.
+2026-07-07T07:11:51.398032862Z CA certificates copied and updated successfully.
+2026-07-07T07:11:52.172657429Z  * Starting periodic command scheduler cron
+2026-07-07T07:11:52.318602025Z    ...done.
+2026-07-07T07:11:52.594254945Z Could not find build manifest file at '/home/site/wwwroot/oryx-manifest.toml'
+2026-07-07T07:11:52.594276598Z Could not find operation ID in manifest. Generating an operation id...
+2026-07-07T07:11:52.594283318Z Build Operation ID: 629dbbe7-3c2f-457c-917f-e56769111fae
+2026-07-07T07:11:53.241441234Z Environment Variables for Application Insight's IPA Codeless Configuration exists..
+2026-07-07T07:11:53.385134262Z Writing output script to '/opt/startup/startup.sh'
+2026-07-07T07:11:53.974236335Z Running #!/bin/sh
+2026-07-07T07:11:53.974262114Z 
+2026-07-07T07:11:53.974268714Z # Enter the source directory to make sure the script runs where the user expects
+2026-07-07T07:11:53.974505011Z cd "/home/site/wwwroot"
+2026-07-07T07:11:53.974513814Z 
+2026-07-07T07:11:53.974518261Z export NODE_PATH=/usr/local/lib/node_modules:$NODE_PATH
+2026-07-07T07:11:53.974523268Z if [ -z "$PORT" ]; then
+2026-07-07T07:11:53.974528046Z 		export PORT=8080
+2026-07-07T07:11:53.974532553Z fi
+2026-07-07T07:11:53.974537560Z 
+2026-07-07T07:11:53.974542097Z npm start
+2026-07-07T07:11:54.740089120Z npm info using npm@10.9.2
+2026-07-07T07:11:54.740355492Z npm info using node@v24.15.0
+2026-07-07T07:11:55.576384385Z 
+2026-07-07T07:11:55.576411646Z > employee-management-portal@1.0.0 start
+2026-07-07T07:11:55.576416033Z > node app.js
+2026-07-07T07:11:55.576419438Z 
+2026-07-07T07:11:55.644987916Z node:internal/modules/cjs/loader:1479
+2026-07-07T07:11:55.645028837Z   throw err;
+2026-07-07T07:11:55.645034616Z   ^
+2026-07-07T07:11:55.645039664Z 
+2026-07-07T07:11:55.645044211Z Error: Cannot find module 'dotenv'
+2026-07-07T07:11:55.645048257Z Require stack:
+2026-07-07T07:11:55.645051872Z - /home/site/wwwroot/app.js
+2026-07-07T07:11:55.645055998Z     at Module._resolveFilename (node:internal/modules/cjs/loader:1476:15)
+2026-07-07T07:11:55.645059814Z     at wrapResolveFilename (node:internal/modules/cjs/loader:1049:27)
+2026-07-07T07:11:55.645063720Z     at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1073:10)
+2026-07-07T07:11:55.645067546Z     at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1094:12)
+2026-07-07T07:11:55.645071181Z     at Module._load (node:internal/modules/cjs/loader:1262:25)
+2026-07-07T07:11:55.645074767Z     at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+2026-07-07T07:11:55.645078412Z     at Module.require (node:internal/modules/cjs/loader:1576:12)
+2026-07-07T07:11:55.645081998Z     at require (node:internal/modules/helpers:153:16)
+2026-07-07T07:11:55.645085703Z     at Object.<anonymous> (/home/site/wwwroot/app.js:1:1)
+2026-07-07T07:11:55.645089970Z     at Module._compile (node:internal/modules/cjs/loader:1830:14) {
+2026-07-07T07:11:55.645093896Z   code: 'MODULE_NOT_FOUND',
+2026-07-07T07:11:55.645097511Z   requireStack: [ '/home/site/wwwroot/app.js' ]
+2026-07-07T07:11:55.645100996Z }
+2026-07-07T07:11:55.645104381Z 
+2026-07-07T07:11:55.645107746Z Node.js v24.15.0
+
+2026-07-07T07:15:18.758770980Z    _____                               
+2026-07-07T07:15:18.758836258Z   /  _  \ __________ _________   ____  
+2026-07-07T07:15:18.758841957Z  /  /_\  \\___   /  |  \_  __ \_/ __ \ 
+2026-07-07T07:15:18.758846674Z /    |    \/    /|  |  /|  | \/\  ___/ 
+2026-07-07T07:15:18.758851972Z \____|__  /_____ \____/ |__|    \___  >
+2026-07-07T07:15:18.758857300Z         \/      \/                  \/ 
+2026-07-07T07:15:18.758862057Z A P P   S E R V I C E   O N   L I N U X
+2026-07-07T07:15:18.758866764Z 
+2026-07-07T07:15:18.758871161Z Documentation    : http://aka.ms/webapp-linux
+2026-07-07T07:15:18.758875357Z NodeJS quickstart: https://aka.ms/node-qs
+2026-07-07T07:15:18.758879363Z NodeJS Version   : v24.15.0
+2026-07-07T07:15:18.758884231Z Instance Name    : 10-30-0-145
+2026-07-07T07:15:18.758888727Z Instance Id      : 9bcf6cec3fed46c7090fdc3fa5c67430c7b41c781e86a0ecbf9de328b07e736c
+2026-07-07T07:15:18.758893134Z 
+2026-07-07T07:15:18.758896990Z Note: Any data outside '/home' is not persisted
+2026-07-07T07:15:20.355488662Z  * Starting OpenBSD Secure Shell server sshd
+2026-07-07T07:15:20.378069533Z    ...done.
+2026-07-07T07:15:20.384491729Z WEBSITES_INCLUDE_CLOUD_CERTS is not set to true.
+2026-07-07T07:15:20.406484172Z Updating certificates in /etc/ssl/certs...
+2026-07-07T07:15:27.126706875Z rehash: warning: skipping duplicate certificate in SSLcom-TLS-Root-2022-ECC.pem
+2026-07-07T07:15:27.127290607Z rehash: warning: skipping duplicate certificate in SSLcom-TLS-Root-2022-RSA.pem
+2026-07-07T07:15:27.199986517Z rehash: warning: skipping ca-certificates.crt,it does not contain exactly one certificate or CRL
+2026-07-07T07:15:27.214072095Z 4 added, 0 removed; done.
+2026-07-07T07:15:27.214621294Z Running hooks in /etc/ca-certificates/update.d...
+2026-07-07T07:15:27.218387180Z done.
+2026-07-07T07:15:27.226610040Z CA certificates copied and updated successfully.
+2026-07-07T07:15:27.347859846Z  * Starting periodic command scheduler cron
+2026-07-07T07:15:27.355270935Z    ...done.
+2026-07-07T07:15:27.461860300Z Could not find build manifest file at '/home/site/wwwroot/oryx-manifest.toml'
+2026-07-07T07:15:27.462243739Z Could not find operation ID in manifest. Generating an operation id...
+2026-07-07T07:15:27.462566296Z Build Operation ID: c7f14424-8eac-4cfb-9e64-f06ebc10072f
+2026-07-07T07:15:28.159621537Z Environment Variables for Application Insight's IPA Codeless Configuration exists..
+2026-07-07T07:15:28.319422143Z Writing output script to '/opt/startup/startup.sh'
+2026-07-07T07:15:29.256279096Z Running #!/bin/sh
+2026-07-07T07:15:29.256314149Z 
+2026-07-07T07:15:29.256320659Z # Enter the source directory to make sure the script runs where the user expects
+2026-07-07T07:15:29.256338876Z cd "/home/site/wwwroot"
+2026-07-07T07:15:29.256343203Z 
+2026-07-07T07:15:29.256347189Z export NODE_PATH=/usr/local/lib/node_modules:$NODE_PATH
+2026-07-07T07:15:29.256351245Z if [ -z "$PORT" ]; then
+2026-07-07T07:15:29.256354900Z 		export PORT=8080
+2026-07-07T07:15:29.256359147Z fi
+2026-07-07T07:15:29.256363033Z 
+2026-07-07T07:15:29.256366798Z npm start
+2026-07-07T07:15:29.844754371Z npm info using npm@10.9.2
+2026-07-07T07:15:29.846367887Z npm info using node@v24.15.0
+2026-07-07T07:15:30.783120745Z 
+2026-07-07T07:15:30.783154927Z > employee-management-portal@1.0.0 start
+2026-07-07T07:15:30.783160876Z > node app.js
+2026-07-07T07:15:30.783165252Z 
+2026-07-07T07:15:30.855268360Z node:internal/modules/cjs/loader:1479
+2026-07-07T07:15:30.855305647Z   throw err;
+2026-07-07T07:15:30.855356583Z   ^
+2026-07-07T07:15:30.855361261Z 
+2026-07-07T07:15:30.855365697Z Error: Cannot find module 'dotenv'
+2026-07-07T07:15:30.855369823Z Require stack:
+2026-07-07T07:15:30.855373960Z - /home/site/wwwroot/app.js
+2026-07-07T07:15:30.855378076Z     at Module._resolveFilename (node:internal/modules/cjs/loader:1476:15)
+2026-07-07T07:15:30.855381982Z     at wrapResolveFilename (node:internal/modules/cjs/loader:1049:27)
+2026-07-07T07:15:30.855385727Z     at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1073:10)
+2026-07-07T07:15:30.855389723Z     at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1094:12)
+2026-07-07T07:15:30.855393629Z     at Module._load (node:internal/modules/cjs/loader:1262:25)
+2026-07-07T07:15:30.855397405Z     at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+2026-07-07T07:15:30.855400870Z     at Module.require (node:internal/modules/cjs/loader:1576:12)
+2026-07-07T07:15:30.855404666Z     at require (node:internal/modules/helpers:153:16)
+2026-07-07T07:15:30.855408382Z     at Object.<anonymous> (/home/site/wwwroot/app.js:1:1)
+2026-07-07T07:15:30.855412538Z     at Module._compile (node:internal/modules/cjs/loader:1830:14) {
+2026-07-07T07:15:30.855416604Z   code: 'MODULE_NOT_FOUND',
+2026-07-07T07:15:30.855420390Z   requireStack: [ '/home/site/wwwroot/app.js' ]
+2026-07-07T07:15:30.855424246Z }
+2026-07-07T07:15:30.855428282Z 
+2026-07-07T07:15:30.855432268Z Node.js v24.15.0
+
+2026-07-07T07:27:06.395966069Z    _____                               
+2026-07-07T07:27:06.400768933Z   /  _  \ __________ _________   ____  
+2026-07-07T07:27:06.400775153Z  /  /_\  \\___   /  |  \_  __ \_/ __ \ 
+2026-07-07T07:27:06.400780060Z /    |    \/    /|  |  /|  | \/\  ___/ 
+2026-07-07T07:27:06.400784407Z \____|__  /_____ \____/ |__|    \___  >
+2026-07-07T07:27:06.400789074Z         \/      \/                  \/ 
+2026-07-07T07:27:06.400793440Z A P P   S E R V I C E   O N   L I N U X
+2026-07-07T07:27:06.400797546Z 
+2026-07-07T07:27:06.400801933Z Documentation    : http://aka.ms/webapp-linux
+2026-07-07T07:27:06.400806270Z NodeJS quickstart: https://aka.ms/node-qs
+2026-07-07T07:27:06.400810686Z NodeJS Version   : v24.15.0
+2026-07-07T07:27:06.400815043Z Instance Name    : 10-30-0-145
+2026-07-07T07:27:06.400819119Z Instance Id      : 9bcf6cec3fed46c7090fdc3fa5c67430c7b41c781e86a0ecbf9de328b07e736c
+2026-07-07T07:27:06.400823095Z 
+2026-07-07T07:27:06.400826861Z Note: Any data outside '/home' is not persisted
+2026-07-07T07:27:07.279855356Z  * Starting OpenBSD Secure Shell server sshd
+2026-07-07T07:27:07.307832895Z    ...done.
+2026-07-07T07:27:07.323500301Z WEBSITES_INCLUDE_CLOUD_CERTS is not set to true.
+2026-07-07T07:27:07.357899941Z Updating certificates in /etc/ssl/certs...
+2026-07-07T07:27:30.664034447Z rehash: warning: skipping duplicate certificate in SSLcom-TLS-Root-2022-ECC.pem
+2026-07-07T07:27:30.664652847Z rehash: warning: skipping duplicate certificate in SSLcom-TLS-Root-2022-RSA.pem
+2026-07-07T07:27:30.744574184Z rehash: warning: skipping ca-certificates.crt,it does not contain exactly one certificate or CRL
+2026-07-07T07:27:30.761142873Z 4 added, 0 removed; done.
+2026-07-07T07:27:30.761659570Z Running hooks in /etc/ca-certificates/update.d...
+2026-07-07T07:27:30.765366029Z done.
+2026-07-07T07:27:30.774990474Z CA certificates copied and updated successfully.
+2026-07-07T07:27:30.857427134Z  * Starting periodic command scheduler cron
+2026-07-07T07:27:30.868519441Z    ...done.
+2026-07-07T07:27:31.065805449Z Could not find build manifest file at '/home/site/wwwroot/oryx-manifest.toml'
+2026-07-07T07:27:31.065842174Z Could not find operation ID in manifest. Generating an operation id...
+2026-07-07T07:27:31.065849044Z Build Operation ID: 3cdc4400-c180-4ae5-acb9-536df948dd18
+2026-07-07T07:27:31.783633997Z Environment Variables for Application Insight's IPA Codeless Configuration exists..
+2026-07-07T07:27:31.927790885Z Writing output script to '/opt/startup/startup.sh'
+2026-07-07T07:27:32.167298482Z Running #!/bin/sh
+2026-07-07T07:27:32.167489309Z 
+2026-07-07T07:27:32.167498082Z # Enter the source directory to make sure the script runs where the user expects
+2026-07-07T07:27:32.167525323Z cd "/home/site/wwwroot"
+2026-07-07T07:27:32.167530100Z 
+2026-07-07T07:27:32.170160566Z export NODE_PATH=/usr/local/lib/node_modules:$NODE_PATH
+2026-07-07T07:27:32.170173115Z if [ -z "$PORT" ]; then
+2026-07-07T07:27:32.170178352Z 		export PORT=8080
+2026-07-07T07:27:32.170183781Z fi
+2026-07-07T07:27:32.170187907Z 
+2026-07-07T07:27:32.170191893Z npm start
+2026-07-07T07:27:33.094646315Z npm info using npm@10.9.2
+2026-07-07T07:27:33.095459989Z npm info using node@v24.15.0
+2026-07-07T07:27:34.312607269Z 
+2026-07-07T07:27:34.312633779Z > employee-management-portal@1.0.0 start
+2026-07-07T07:27:34.312639868Z > node app.js
+2026-07-07T07:27:34.312644365Z 
+2026-07-07T07:27:34.398465026Z node:internal/modules/cjs/loader:1479
+2026-07-07T07:27:34.398500018Z   throw err;
+2026-07-07T07:27:34.398504415Z   ^
+2026-07-07T07:27:34.398507830Z 
+2026-07-07T07:27:34.398510895Z Error: Cannot find module 'dotenv'
+2026-07-07T07:27:34.398513869Z Require stack:
+2026-07-07T07:27:34.398516874Z - /home/site/wwwroot/app.js
+2026-07-07T07:27:34.398519798Z     at Module._resolveFilename (node:internal/modules/cjs/loader:1476:15)
+2026-07-07T07:27:34.398522903Z     at wrapResolveFilename (node:internal/modules/cjs/loader:1049:27)
+2026-07-07T07:27:34.398525827Z     at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1073:10)
+2026-07-07T07:27:34.398528812Z     at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1094:12)
+2026-07-07T07:27:34.398531746Z     at Module._load (node:internal/modules/cjs/loader:1262:25)
+2026-07-07T07:27:34.398534691Z     at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+2026-07-07T07:27:34.398537585Z     at Module.require (node:internal/modules/cjs/loader:1576:12)
+2026-07-07T07:27:34.398540489Z     at require (node:internal/modules/helpers:153:16)
+2026-07-07T07:27:34.398543334Z     at Object.<anonymous> (/home/site/wwwroot/app.js:1:1)
+2026-07-07T07:27:34.398550675Z     at Module._compile (node:internal/modules/cjs/loader:1830:14) {
+2026-07-07T07:27:34.398555222Z   code: 'MODULE_NOT_FOUND',
+2026-07-07T07:27:34.398559558Z   requireStack: [ '/home/site/wwwroot/app.js' ]
+2026-07-07T07:27:34.398564285Z }
+2026-07-07T07:27:34.398568622Z 
+2026-07-07T07:27:34.398573209Z Node.js v24.15.0
+

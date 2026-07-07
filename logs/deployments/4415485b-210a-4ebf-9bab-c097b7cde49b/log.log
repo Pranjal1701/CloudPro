@@ -1,0 +1,110 @@
+2026-07-03T13:11:07.7687344Z,Updating submodules.,f346f4d5-4d1a-4196-82b2-739d1027a64d,0
+2026-07-03T13:11:08.9293329Z,Preparing deployment for commit id '4415485b-2'.,56c35b8e-e7d2-41b4-8298-4f23934610d0,0
+2026-07-03T13:11:09.2818657Z,PreDeployment: context.CleanOutputPath False,9eca1f91-ecb1-4dd5-9cfc-bff4f1a2b20e,0
+2026-07-03T13:11:09.4551307Z,PreDeployment: context.OutputPath /home/site/wwwroot,bf078a60-dc12-4b61-80f4-d2432e77ff09,0
+2026-07-03T13:11:09.5836647Z,Repository path is /tmp/zipdeploy/extracted,f2b71e73-1b5a-424c-aa50-e6f04d686fd7,0
+2026-07-03T13:11:09.7436518Z,Running oryx build...,429189b5-7445-4b13-a435-892532ac09c0,0
+	2026-07-03T13:11:09.7727247Z,Command: oryx build /tmp/zipdeploy/extracted -o /home/site/wwwroot --platform nodejs --platform-version 24 -p virtualenv_name= --log-file /tmp/build-debug.log  -i /tmp/8ded9048c59b661 -p compress_node_modules=tar-gz | tee /tmp/oryx-build.log,,0
+	2026-07-03T13:11:11.6416762Z,Operation performed by Microsoft Oryx&comma; https://github.com/Microsoft/Oryx,,0
+	2026-07-03T13:11:11.6784059Z,You can report issues at https://github.com/Microsoft/Oryx/issues,,0
+	2026-07-03T13:11:11.7010811Z,,,0
+	2026-07-03T13:11:11.7163628Z,Oryx Version: 0.2.20260513.1+5c94136d0d5c06204a00d688dc7aea902452e52c&comma; Commit: 5c94136d0d5c06204a00d688dc7aea902452e52c&comma; ReleaseTagName: 20260513.1,,0
+	2026-07-03T13:11:11.7325807Z,,,0
+	2026-07-03T13:11:11.7693006Z,Build Operation ID: 74af99c9bcba56c6,,0
+	2026-07-03T13:11:11.8026600Z,Repository Commit : 4415485b-210a-4ebf-9bab-c097b7cde49b,,0
+	2026-07-03T13:11:11.8195094Z,OS Type           : noble,,0
+	2026-07-03T13:11:11.8384762Z,Image Type        : githubactions,,0
+	2026-07-03T13:11:11.8574157Z,,,0
+	2026-07-03T13:11:11.8860690Z,Primary SDK Storage URL: https://oryx-cdn.microsoft.io,,0
+	2026-07-03T13:11:11.9078351Z,Backup SDK Storage URL: ,,0
+	2026-07-03T13:11:11.9219530Z,ACR SDK Registry URL: (not set),,0
+	2026-07-03T13:11:11.9345065Z,SDK provider status:,,0
+	2026-07-03T13:11:11.9525332Z,  External ACR SDK provider: Enabled,,0
+	2026-07-03T13:11:11.9810970Z,  External SDK provider: Enabled,,0
+	2026-07-03T13:11:11.9962667Z,  Direct ACR SDK provider: Disabled,,0
+	2026-07-03T13:11:12.0111919Z,  Blob SDK provider: Enabled,,0
+	2026-07-03T13:11:12.0319996Z,External ACR SDK provider is enabled. Only using user-specified platform: nodejs,,0
+	2026-07-03T13:11:12.0526430Z,Detecting platforms...,,0
+	2026-07-03T13:11:13.4865168Z,External ACR provider resolved version '24.15.0' for nodejs.,,0
+	2026-07-03T13:11:13.5243927Z,Version resolved using external ACR SDK provider.,,0
+	2026-07-03T13:11:13.5608717Z,Detected following platforms:,,0
+	2026-07-03T13:11:13.5951286Z,  nodejs: 24.15.0,,0
+	2026-07-03T13:11:13.6356593Z,Requesting SDK from ACR via external provider: nodejs 24.15.0 (noble),,0
+	2026-07-03T13:11:15.5842814Z,Successfully pulled SDK from ACR via external provider: nodejs 24.15.0,,0
+	2026-07-03T13:11:15.6209741Z,SDK for 'nodejs' version '24.15.0' fetched via external ACR provider.,,0
+	2026-07-03T13:11:15.6382810Z,Version '24.15.0' of platform 'nodejs' is not installed. Generating script to install it...,,0
+	2026-07-03T13:11:15.6823765Z,Detected the following frameworks: Express,,0
+	2026-07-03T13:11:15.7814078Z,,,0
+	2026-07-03T13:11:15.8081601Z,Using intermediate directory '/tmp/8ded9048c59b661'.,,0
+	2026-07-03T13:11:15.8305526Z,,,0
+	2026-07-03T13:11:15.8564892Z,Copying files to the intermediate directory...,,0
+	2026-07-03T13:11:15.9945781Z,Copying files to intermediate directory done in 0 sec(s).,,0
+	2026-07-03T13:11:16.0182315Z,,,0
+	2026-07-03T13:11:16.0404435Z,Source directory     : /tmp/8ded9048c59b661,,0
+	2026-07-03T13:11:16.2948356Z,Destination directory: /home/site/wwwroot,,0
+	2026-07-03T13:11:16.3398320Z,,,0
+	2026-07-03T13:11:16.3629816Z,Installing platform...,,0
+	2026-07-03T13:11:16.4030124Z,,,0
+	2026-07-03T13:11:16.4465731Z,Downloading and extracting 'nodejs' version '24.15.0' to '/tmp/oryx/platforms/nodejs/24.15.0'...,,0
+	2026-07-03T13:11:16.4647956Z,Detected image debian flavor: noble.,,0
+	2026-07-03T13:11:16.4884143Z,SDK binary download was skipped. Looking for cached tarball...,,0
+	2026-07-03T13:11:16.5124989Z,Found tarball at /var/OryxAcrSdks/nodejs/nodejs-noble-24.15.0.tar.gz,,0
+	2026-07-03T13:11:18.9119960Z,Successfully extracted nodejs version 24.15.0 from cached tarball.,,0
+	2026-07-03T13:11:19.3971938Z,,,0
+	2026-07-03T13:11:19.4148320Z,Platform installation done in 3 sec(s).,,0
+	2026-07-03T13:11:19.5476047Z,Running build script snippets...,,0
+	2026-07-03T13:11:19.5611368Z,Removing existing manifest file,,0
+	2026-07-03T13:11:19.5748350Z,Creating directory for command manifest file if it does not exist,,0
+	2026-07-03T13:11:19.5941589Z,Creating a manifest file...,,0
+	2026-07-03T13:11:19.6075209Z,Node Build Command Manifest file created.,,0
+	2026-07-03T13:11:19.6209889Z,,,0
+	2026-07-03T13:11:19.6375719Z,Using Node version:,,0
+	2026-07-03T13:11:20.7063000Z,v24.15.0,,0
+	2026-07-03T13:11:20.7381696Z,,,0
+	2026-07-03T13:11:20.7562830Z,Using Npm version:,,0
+	2026-07-03T13:11:21.1741273Z,11.12.1,,0
+	2026-07-03T13:11:21.2505384Z,,,0
+	2026-07-03T13:11:21.2768154Z,Running 'npm install'...,,0
+	2026-07-03T13:11:21.3088290Z,,,0
+	2026-07-03T13:11:28.8968391Z,,,0
+	2026-07-03T13:11:28.9113126Z,npm notice,,1
+	2026-07-03T13:11:28.9336110Z,added 144 packages&comma; and audited 145 packages in 8s,,0
+	2026-07-03T13:11:28.9723789Z,,,0
+	2026-07-03T13:11:28.9797597Z,npm notice New minor version of npm available! 11.12.1 -> 11.18.0,,1
+	2026-07-03T13:11:28.9972728Z,41 packages are looking for funding,,0
+	2026-07-03T13:11:29.0186953Z,  run `npm fund` for details,,0
+	2026-07-03T13:11:29.0272932Z,npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.18.0,,1
+	2026-07-03T13:11:29.0495556Z,,,0
+	2026-07-03T13:11:29.0763833Z,npm notice To update run: npm install -g npm@11.18.0,,1
+	2026-07-03T13:11:29.0819428Z,found 0 vulnerabilities,,0
+	2026-07-03T13:11:29.1128091Z,npm notice,,1
+	2026-07-03T13:11:29.1258431Z,,,0
+	2026-07-03T13:11:29.1543827Z,Zipping existing node_modules folder...,,0
+	2026-07-03T13:11:30.0812543Z,Done in 2 sec(s).,,0
+	2026-07-03T13:11:30.1203061Z,Build script snippets done in 11 sec(s).,,0
+	2026-07-03T13:11:30.1441019Z,Preparing output...,,0
+	2026-07-03T13:11:30.1715289Z,Using standard output preparation...,,0
+	2026-07-03T13:11:30.1973231Z,,,0
+	2026-07-03T13:11:30.2182834Z,Copying files to destination directory '/home/site/wwwroot'...,,0
+	2026-07-03T13:11:30.8146218Z,Copying to destination directory done in 0 sec(s).,,0
+	2026-07-03T13:11:30.8375838Z,Total time for destination directory preparation done in 0 sec(s).,,0
+	2026-07-03T13:11:30.8949522Z,,,0
+	2026-07-03T13:11:30.9324194Z,Removing existing manifest file,,0
+	2026-07-03T13:11:30.9643175Z,Creating a manifest file...,,0
+	2026-07-03T13:11:31.0042999Z,Manifest file created.,,0
+	2026-07-03T13:11:31.0325717Z,Copying .ostype to manifest output directory.,,0
+	2026-07-03T13:11:31.0564886Z,,,0
+	2026-07-03T13:11:31.0753818Z,Total execution done in 15 sec(s).,,0
+2026-07-03T13:11:32.8578792Z,Running post deployment command(s)...,a6f576ce-6bbd-4763-9229-f78652ee7091,0
+2026-07-03T13:11:33.0182461Z,,0b666734-f4c6-44c4-97fd-ff3b69db304a,0
+2026-07-03T13:11:33.1656558Z,Generating summary of Oryx build,fa602766-1e10-49fa-ac3d-653953762c34,0
+2026-07-03T13:11:33.3788047Z,Parsing the build logs,0ccb3559-8242-4b17-9346-ebf6ce30e085,0
+2026-07-03T13:11:33.5495089Z,Found 0 issue(s),0fe5c644-580a-479d-a506-d5414a4d2707,0
+2026-07-03T13:11:33.6928837Z,,cc2bd506-d641-44eb-bab9-bd396acc52d6,0
+2026-07-03T13:11:33.8413534Z,Build Summary :,296376d8-fd32-4b5c-8e51-59ad55c71d61,0
+2026-07-03T13:11:34.0270964Z,===============,dad5326b-2836-494d-a4f5-c205857f2bd9,0
+2026-07-03T13:11:34.1819653Z,Errors (0),2d7ce3ab-d105-4c34-a06f-adf6f2552baa,0
+2026-07-03T13:11:34.3344874Z,Warnings (0),c5ac35e2-2ba5-45bb-8237-cc493daa1032,0
+2026-07-03T13:11:34.5116236Z,,ca7b5227-be59-4815-8795-31b02e3ae111,0
+2026-07-03T13:11:34.7089655Z,Triggering container recycle for OneDeploy by adding/updating restartTrigger.txt to the site root path,9cd4c1eb-5028-494f-a8ee-1b60b86b8e66,0
+2026-07-03T13:11:34.9659360Z,Deployment successful. deployer = OneDeploy deploymentPath = OneDeploy,ed9b913f-cd5f-452e-b372-d0a4782b9cfb,0
