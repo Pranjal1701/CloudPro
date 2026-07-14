@@ -1,22 +1,22 @@
 # Employee Management Portal
 
-A Node.js + Express web application that sends employee CRUD operations as JSON messages to an **Azure Service Bus Queue**. A downstream Azure Logic App picks up these messages and persists them to Azure Data Lake Storage Gen2.
+A Node.js + Express web application that sends employee CRUD operations as JSON messages to an **Azure Service Bus Queue**. A downstream Azure Logic App picks up these messages and persists them to Azure Blob Storage, which then triggers an **Azure Data Factory** pipeline to transform the data and push it into an **Azure SQL Database**.
 
 ---
 
 ## Architecture
 
-```
-┌───────────────────┐     ┌──────────────────────┐     ┌─────────────────┐     ┌──────────────────┐
-│   Browser (UI)    │────▶│  Express App (EJS)   │────▶│  Azure Service  │────▶│   Azure Logic    │
-│                   │     │  Node.js + Bootstrap  │     │   Bus Queue     │     │      App         │
-└───────────────────┘     └──────────────────────┘     └─────────────────┘     └────────┬─────────┘
-                                                                                        │
-                                                                                        ▼
-                                                                               ┌──────────────────┐
-                                                                               │  Azure Storage   │
-                                                                               │  (ADLS Gen2)     │
-                                                                               └──────────────────┘
+```text
+┌──────────────┐     ┌───────────────┐     ┌───────────────┐     ┌─────────────┐
+│ Browser (UI) │────▶│  Express App  │────▶│ Azure Service │────▶│ Azure Logic │
+│              │     │ (Node.js/EJS) │     │   Bus Queue   │     │     App     │
+└──────────────┘     └───────────────┘     └───────────────┘     └──────┬──────┘
+                                                                        │
+                                                                        ▼
+┌──────────────────┐     ┌─────────────────────┐     ┌─────────────────────────┐
+│ Azure SQL DB     │◀────│ Azure Data Factory  │◀────│ Azure Blob Storage      │
+│ (Employee Table) │     │ (Mapping Data Flow) │     │ (JSON Files)            │
+└──────────────────┘     └─────────────────────┘     └─────────────────────────┘
 ```
 
 ### Flow
@@ -24,8 +24,11 @@ A Node.js + Express web application that sends employee CRUD operations as JSON 
 1. User fills in employee details on the Bootstrap UI.
 2. Express controller validates the input and constructs a JSON message.
 3. The `ServiceBusService` sends the message to `employee-queue`.
-4. An Azure Logic App triggers on new queue messages.
-5. The Logic App writes the data to Azure Data Lake Storage Gen2.
+4. An Azure Logic App triggers on new queue messages and writes them as JSON files to Azure Blob Storage.
+5. An **Azure Data Factory** Blob Storage Event Trigger fires on the new file.
+6. A **Mapping Data Flow** reads the JSON, cleanses the data (e.g., standardizing text, adding UTC timestamps), evaluates the `Operation` tag (Create/Update/Delete), and writes directly to the Azure SQL Database.
+
+> **Modernization Note:** The data ingestion pipeline was recently modernized. We migrated away from using rigid SQL Stored Procedures to handle CRUD operations, and instead implemented ADF Mapping Data Flows. This centralizes the transformation logic in the compute layer before data reaches SQL, improving scalability and maintainability.
 
 ---
 
