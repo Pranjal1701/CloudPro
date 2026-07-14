@@ -16,8 +16,10 @@
   "author": "Pranjal",
   "license": "ISC",
   "dependencies": {
+    "applicationinsights": "^3.15.1",
     "dotenv": "^16.4.7",
     "ejs": "^3.1.10",
-    "express": "^4.21.2"
+    "express": "^4.21.2",
+    "mssql": "^12.7.0"
   }
 }

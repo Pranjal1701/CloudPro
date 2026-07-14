@@ -61,6 +61,10 @@ class ApimService {
         return this._sendRequest(`/employees/${employeeId}`, 'DELETE');
     }
     
+    async sendMessage(employeeMessage) {
+        return this._sendRequest('/employees', 'POST', employeeMessage);
+    }
+    
     async getEmployees() {
         return this._sendRequest('/employees', 'GET');
     }

@@ -1,8 +1,23 @@
 const apimService = require('../services/apimService');
 
+// Helper to fetch employees and render index
+const renderIndex = async (res, message = null, messageType = null) => {
+    let employees = [];
+    try {
+        const response = await apimService.getEmployees();
+        if (response.success && response.data) {
+            employees = Array.isArray(response.data) ? response.data : [];
+        }
+    } catch (error) {
+        console.error(`[Controller] Failed to fetch employees: ${error.message}`);
+        // Optional: you can show an error message if fetching fails, but let's just log it
+    }
+    res.render('index', { message, messageType, employees });
+};
+
 // Render the main form
-exports.getForm = (req, res) => {
-    res.render('index', { message: null, messageType: null });
+exports.getForm = async (req, res) => {
+    await renderIndex(res);
 };
 
 // Create Employee
@@ -10,21 +25,15 @@ exports.createEmployee = async (req, res) => {
     try {
         const { employeeId, name, department, designation, salary } = req.body;
 
-        // Validation
         if (!employeeId || !name || !department) {
-            return res.render('index', {
-                message: 'Employee Id, Name, and Department are required for Create.',
-                messageType: 'danger'
-            });
+            return await renderIndex(res, 'Employee Id, Name, and Department are required for Create.', 'danger');
         }
         if (salary && isNaN(Number(salary))) {
-            return res.render('index', {
-                message: 'Salary must be a numeric value.',
-                messageType: 'danger'
-            });
+            return await renderIndex(res, 'Salary must be a numeric value.', 'danger');
         }
 
         const employeeMessage = {
+            Operation: 'Create',
             EmployeeId: Number(employeeId),
             Name: name.trim(),
             Department: department.trim(),
@@ -32,18 +41,11 @@ exports.createEmployee = async (req, res) => {
             Salary: salary ? Number(salary) : 0
         };
 
-        await apimService.createEmployee(employeeMessage);
-
-        res.render('index', {
-            message: `Create operation for Employee ${employeeId} sent successfully!`,
-            messageType: 'success'
-        });
+        await apimService.sendMessage(employeeMessage);
+        await renderIndex(res, `Create operation for Employee ${employeeId} sent successfully!`, 'success');
     } catch (error) {
         console.error(`[Controller] Create failed: ${error.message}`);
-        res.render('index', {
-            message: `Failed to send Create operation: ${error.message}`,
-            messageType: 'danger'
-        });
+        await renderIndex(res, `Failed to send Create operation: ${error.message}`, 'danger');
     }
 };
 
@@ -53,19 +55,14 @@ exports.updateEmployee = async (req, res) => {
         const { employeeId, name, department, designation, salary } = req.body;
 
         if (!employeeId || !name || !department) {
-            return res.render('index', {
-                message: 'Employee Id, Name, and Department are required for Update.',
-                messageType: 'danger'
-            });
+            return await renderIndex(res, 'Employee Id, Name, and Department are required for Update.', 'danger');
         }
         if (salary && isNaN(Number(salary))) {
-            return res.render('index', {
-                message: 'Salary must be a numeric value.',
-                messageType: 'danger'
-            });
+            return await renderIndex(res, 'Salary must be a numeric value.', 'danger');
         }
 
         const employeeMessage = {
+            Operation: 'Update',
             EmployeeId: Number(employeeId),
             Name: name.trim(),
             Department: department.trim(),
@@ -73,18 +70,11 @@ exports.updateEmployee = async (req, res) => {
             Salary: salary ? Number(salary) : 0
         };
 
-        await apimService.updateEmployee(employeeId, employeeMessage);
-
-        res.render('index', {
-            message: `Update operation for Employee ${employeeId} sent successfully!`,
-            messageType: 'success'
-        });
+        await apimService.sendMessage(employeeMessage);
+        await renderIndex(res, `Update operation for Employee ${employeeId} sent successfully!`, 'success');
     } catch (error) {
         console.error(`[Controller] Update failed: ${error.message}`);
-        res.render('index', {
-            message: `Failed to send Update operation: ${error.message}`,
-            messageType: 'danger'
-        });
+        await renderIndex(res, `Failed to send Update operation: ${error.message}`, 'danger');
     }
 };
 
@@ -94,23 +84,18 @@ exports.deleteEmployee = async (req, res) => {
         const { employeeId } = req.body;
 
         if (!employeeId) {
-            return res.render('index', {
-                message: 'Employee Id is required for Delete.',
-                messageType: 'danger'
-            });
+            return await renderIndex(res, 'Employee Id is required for Delete.', 'danger');
         }
 
-        await apimService.deleteEmployee(employeeId);
+        const employeeMessage = {
+            Operation: 'Delete',
+            EmployeeId: Number(employeeId)
+        };
 
-        res.render('index', {
-            message: `Delete operation for Employee ${employeeId} sent successfully!`,
-            messageType: 'success'
-        });
+        await apimService.sendMessage(employeeMessage);
+        await renderIndex(res, `Delete operation for Employee ${employeeId} sent successfully!`, 'success');
     } catch (error) {
         console.error(`[Controller] Delete failed: ${error.message}`);
-        res.render('index', {
-            message: `Failed to send Delete operation: ${error.message}`,
-            messageType: 'danger'
-        });
+        await renderIndex(res, `Failed to send Delete operation: ${error.message}`, 'danger');
     }
 };
